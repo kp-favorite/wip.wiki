@@ -1,4 +1,3 @@
-
 Some links:
 * http://learn.github.com/p/intro.html
 * https://git.wiki.kernel.org/index.php/Aliases
@@ -68,5 +67,8 @@ git commit -a
 
 * https://help.github.com/articles/splitting-a-subpath-out-into-a-new-repo
 
+# Submodules
+
+* http://git-scm.com/book/en/Git-Tools-Submodules
 
 
