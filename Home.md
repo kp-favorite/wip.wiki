@@ -2,4 +2,5 @@ This is my public playground with misc. notes and things I'm working on. Feel fr
 
 [[Hosted Issue Tracking]]
 
+[[Git related stuff]]
 
