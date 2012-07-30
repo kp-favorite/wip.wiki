@@ -19,10 +19,16 @@ sudo git push
 sudo git pull
 ```
 
+# Wiki
+
+The open source Gollum wiki manager is used. Markdown (and other markups) are supported.
+
+## Images
+* https://github.com/mojombo/gollum-demo/blob/master/Mordor/Eye-Of-Sauron.md
+
 
 # Advanced stuff
 
 ## Merge two repositories into one
 
 * http://jasonkarns.com/blog/merge-two-git-repositories-into-one/
-
