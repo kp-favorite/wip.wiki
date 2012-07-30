@@ -50,7 +50,7 @@ It is not obvious howto move this into the a hsoted Remine though. I have not se
 
 ### Mantis
 
-
+Available hosted for $6/month here: http://www.a2hosting.com/mantis-hosting
 
 
 ### Gitourious
