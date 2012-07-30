@@ -68,7 +68,7 @@ git commit -a
 
 * https://help.github.com/articles/splitting-a-subpath-out-into-a-new-repo
 
-# Submodules
+## Submodules
 
 * http://git-scm.com/book/en/Git-Tools-Submodules
 
