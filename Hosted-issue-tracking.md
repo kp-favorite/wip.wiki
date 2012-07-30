@@ -31,12 +31,12 @@ Alternatives
 
 ### Redmine 
 
-I'm currently using a Remine I'm hosting myself. 
+I'm currently using a Remine instance I'm hosting myself. 
 
 Hosted Redmine is offered by:
   * plan.io - €9/month
 
-
+It is not obvious howto move this into the a hsoted Remine though. I have not seen any tools for importing and exporting projects.
 
 
 ### Altassian JIRA
