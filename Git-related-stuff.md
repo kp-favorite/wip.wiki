@@ -13,7 +13,7 @@ sudo git commit -a
 sudo git push
 ```
 
-## Update local repositiry - pull
+## Update local repository - pull
 
 ```text
 sudo git pull
