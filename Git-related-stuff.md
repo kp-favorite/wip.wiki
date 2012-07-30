@@ -59,6 +59,6 @@ Merge second repository into new repository
 ```text
 git remote add -f gom-test ../gom-test
 git merge -s ours --no-commit gom-test/master
-git read-tree --prefix=gom-qa -u gom-test/master
+git read-tree --prefix=gom-test -u gom-test/master
 git commit -a
 ```
