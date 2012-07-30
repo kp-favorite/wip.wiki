@@ -1,6 +1,7 @@
 Some links:
 * http://learn.github.com/p/intro.html
 * https://git.wiki.kernel.org/index.php/Aliases
+* http://gitref.org/index.html
 
 # Basics
 
@@ -70,5 +71,4 @@ git commit -a
 # Submodules
 
 * http://git-scm.com/book/en/Git-Tools-Submodules
-
 
