@@ -1,5 +1,8 @@
 # Basics
 
+Some links:
+* http://learn.github.com/p/intro.html
+
 ## Create local copy of repository - clone
 
 ```text
