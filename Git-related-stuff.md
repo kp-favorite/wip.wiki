@@ -1,4 +1,4 @@
-# Introduction
+# Basics
 
 ## Create local copy of repository - clone
 
@@ -18,4 +18,11 @@ sudo git push
 ```text
 sudo git pull
 ```
+
+
+# Advanced stuff
+
+## Merge two repositories into one
+
+* http://jasonkarns.com/blog/merge-two-git-repositories-into-one/
 
