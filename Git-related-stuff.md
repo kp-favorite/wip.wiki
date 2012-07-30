@@ -2,6 +2,7 @@
 
 Some links:
 * http://learn.github.com/p/intro.html
+* https://git.wiki.kernel.org/index.php/Aliases
 
 ## Create local copy of repository - clone
 
