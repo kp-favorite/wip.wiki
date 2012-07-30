@@ -41,7 +41,9 @@ It is not obvious howto move this into the a hsoted Remine though. I have not se
 
 ### Altassian JIRA
 
+Probably the leader at the moment. $10/month for 10 developers with a free trail month.
 
+I think I'll test this one...
 
 ### Google Code
 
