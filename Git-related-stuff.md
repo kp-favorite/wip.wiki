@@ -24,6 +24,25 @@ sudo git push
 sudo git pull
 ```
 
+# Level two
+
+Create a new repository on the command line
+
+```text
+touch README.md
+git init
+git add README.md
+git commit -m "first commit"
+git remote add origin https://github.com/colmsjo/test.git
+git push -u origin master
+Push an existing repository from the command line
+```
+
+```text
+git remote add origin https://github.com/colmsjo/test.git
+git push -u origin master
+```
+
 # Wiki
 
 The open source Gollum wiki manager is used. Markdown (and other markups) are supported.
@@ -71,4 +90,3 @@ git commit -a
 ## Submodules
 
 * http://git-scm.com/book/en/Git-Tools-Submodules
-
