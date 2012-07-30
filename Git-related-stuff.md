@@ -36,3 +36,22 @@ The open source Gollum wiki manager is used. Markdown (and other markups) are su
 ## Merge two repositories into one
 
 * http://jasonkarns.com/blog/merge-two-git-repositories-into-one/
+
+Crate new repository to merge into
+```text
+mkdir gom && cd gom
+git init
+touch .gitignore
+nano test
+git add test 
+git commit -a
+```
+
+Merge first repository into new repository
+```text
+git remote add -f gom-qa ../gom-qa
+git merge -s ours --no-commit gom-qa/master
+git read-tree --prefix=gom-qa -u gom-qa/master
+git commit -a
+```
+
