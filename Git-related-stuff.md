@@ -1,8 +1,9 @@
-# Basics
 
 Some links:
 * http://learn.github.com/p/intro.html
 * https://git.wiki.kernel.org/index.php/Aliases
+
+# Basics
 
 ## Create local copy of repository - clone
 
@@ -62,3 +63,10 @@ git merge -s ours --no-commit gom-test/master
 git read-tree --prefix=gom-test -u gom-test/master
 git commit -a
 ```
+
+## Create repository from sub-directory
+
+* https://help.github.com/articles/splitting-a-subpath-out-into-a-new-repo
+
+
+
