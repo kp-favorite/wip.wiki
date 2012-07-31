@@ -43,6 +43,14 @@ git remote add origin https://github.com/colmsjo/test.git
 git push -u origin master
 ```
 
+Convert a svn repositiry to git
+
+* https://github.com/nirvdrum/svn2git
+
+```text
+
+```
+
 # Wiki
 
 The open source Gollum wiki manager is used. Markdown (and other markups) are supported.
