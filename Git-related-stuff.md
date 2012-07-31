@@ -48,7 +48,7 @@ Convert a svn repositiry to git
 * https://github.com/nirvdrum/svn2git
 
 ```text
-
+ svn2git http://svn.example.com/path/to/repo --rootistrunk
 ```
 
 # Wiki
