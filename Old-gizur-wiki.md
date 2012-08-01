@@ -1,7 +1,4 @@
-# Processer och rutiner
-
-* [[Rutiner]] - Gizur Consulting
-
+Min gamla wiki
 
 ## Applikationer 
 
