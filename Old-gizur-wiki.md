@@ -56,9 +56,9 @@ Externa tjänster:
 * [[Standardavtal]]
 
 * [[IT resources]] - installation och konfiguration av applikationer och servers
- ** [[Gui development]]
- ** [[lighttpd]] - "Lighty"
- ** [[InMemory]]
+ * [[Gui development]]
+ * [[lighttpd]] - "Lighty"
+ * [[InMemory]]
 ** [[jQuery UI]]
 ** [[OfBiz]]
 ** [[VTigerCRM]]
