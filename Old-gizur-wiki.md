@@ -5,18 +5,18 @@ Min gamla wiki
 * Wiki (den här siten) - https://s2.gizur.com/mediawiki/index.php/Main_Page
 * Dokumentserver: https://s2.gizur.com/knowledgetree
 * CRM System
-** Säljstöd - https://s2.gizur.com/vtigercrm/index.php?action=index&module=Home
-** Lista med företag för utskick och telemarketing - https://s2.gizur.com/prospects
+ * Säljstöd - https://s2.gizur.com/vtigercrm/index.php?action=index&module=Home
+ * Lista med företag för utskick och telemarketing - https://s2.gizur.com/prospects
 * Publik website - http://www.gizur.com/wp-login.php?redirect_to=http%3A%2F%2Fwww.gizur.com%2Fwp-admin%2F
-** Google Analystics (måste logga in med colmsjo@gmail.com) - https://www.google.com/analytics
+ * Google Analystics (måste logga in med colmsjo@gmail.com) - https://www.google.com/analytics
 * Infrastruktur och lösenord - [[Gizur IT services]]
 * Lägg upp användare 
-** (LDAP) - https://s2.gizur.com/lam
-** Generera lösenord - https://www.pctools.com/guides/password/
-** Google mail - https://www.google.com/a/cpanel/gizur.com/Dashboard?pli=1
+ * (LDAP) - https://s2.gizur.com/lam
+ * Generera lösenord - https://www.pctools.com/guides/password/
+ * Google mail - https://www.google.com/a/cpanel/gizur.com/Dashboard?pli=1
 * Stöd i systemutveckling
-** https://s2.gizur.com/redmine/
-** https://s2.gizur.com/testlink/
+ * https://s2.gizur.com/redmine/
+ * https://s2.gizur.com/testlink/
 
 
 ## Partners, leverantörer och myndigheter
@@ -59,70 +59,69 @@ Externa tjänster:
  * [[Gui development]]
  * [[lighttpd]] - "Lighty"
  * [[InMemory]]
-** [[jQuery UI]]
-** [[OfBiz]]
-** [[VTigerCRM]]
-** [[Talend]]
-** [[User directories]]
-** [[Portal frameworks]]
-** [[eGroupWare]]
-** [[EDI]]
-** [[Node.js]]
-** [[DNS Introduction]]
-** [[CDN background]]
-** [[concrete5]]
-** [[Jasper]]
-** [[Gatein]]
-** [[Astrisk]]
-** [[Palo]]
-** [[OrangeHRM]]
-** [[Pentaho]]
-** [[FengOffice]]
-** [[Workflow]]
-** [[ProcessMaker]]
-** [[Activiti]]
-** [[Ubuntu]]
-** [[Intalio]]
-** [[jBPM]]
-** [[UltraESB]]
-** [[RabbitMQ]]
-** [[Distributed file systems]]
-** [[s3backer]]
-** [[GlusterFS]]
-** [[vi editor]]
-** [[Zabbix]]
-** [[DocuWiki]]
-** [[CMDB]]
-** [[CakePHP]]
-** [[Mainframe]]
-** [[Website templates]]
-** [[iPhone development]]
-** [[QR codes]]
-** [[Joomla]]
-** [[Kunena]]
-** [[Mediawiki]]
-** [[phpBB]]
-** [[Virtual server with dual NICs]]
-** [[Linux security]]
-** [[GC Website design]] 
-** [[Learning Yii]]
-** [[Wireframes, Mockups and Graphics]]
-** [[Chrome OS]]
-** [[SEO]]
-** [[PHP SCM]]
-** [[PHP Debugging]]
-** [[Client side JavaScript]]
-** [[mobile development]]
-** [[.htaccess setup]]
-** [[apache log files]]
-** [[offline JavaScript apps]]
-** [[Amazon Web Services Development]]
-** [[Using CodeIgniter]]
+ * [[jQuery UI]]
+ * [[OfBiz]]
+ * [[VTigerCRM]]
+ * [[Talend]]
+ * [[User directories]]
+ * [[Portal frameworks]]
+ * [[eGroupWare]]
+ * [[EDI]]
+ * [[Node.js]]
+ * [[DNS Introduction]]
+ * [[CDN background]]
+ * [[concrete5]]
+ * [[Jasper]]
+ * [[Gatein]]
+ * [[Astrisk]]
+ * [[Palo]]
+ * [[OrangeHRM]]
+ * [[Pentaho]]
+ * [[FengOffice]]
+ * [[Workflow]]
+ * [[ProcessMaker]]
+ * [[Activiti]]
+ * [[Ubuntu]]
+ * [[Intalio]]
+ * [[jBPM]]
+ * [[UltraESB]]
+ * [[RabbitMQ]]
+ * [[Distributed file systems]]
+ * [[s3backer]]
+ * [[GlusterFS]]
+ * [[vi editor]]
+ * [[Zabbix]]
+ * [[DocuWiki]]
+ * [[CMDB]]
+ * [[CakePHP]]
+ * [[Mainframe]]
+ * [[Website templates]]
+ * [[iPhone development]]
+ * [[QR codes]]
+ * [[Joomla]]
+ * [[Kunena]]
+ *
+ * [[Mediawiki]]
+ * [[phpBB]]
+ * [[Virtual server with dual NICs]]
+ * [[Linux security]]
+ * [[GC Website design]] 
+ * [[Learning Yii]]
+ * [[Wireframes, Mockups and Graphics]]
+ * [[Chrome OS]]
+ * [[SEO]]
+ * [[PHP SCM]]
+ * [[PHP Debugging]]
+ * [[Client side JavaScript]]
+ * [[mobile development]]
+ * [[.htaccess setup]]
+ * [[apache log files]]
+ * [[offline JavaScript apps]]
+ * [[Amazon Web Services Development]]
+ * [[Using CodeIgniter]]
 
 * [[Översättning]]
 
 # Misc
 
-* [[Main_Page_backup]]
 * [[Fritid]]
-* [[Test]]
