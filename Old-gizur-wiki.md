@@ -1,9 +1,9 @@
-= Processer och rutiner =
+# Processer och rutiner
 
 * [[Rutiner]] - Gizur Consulting
 
 
-=== Applikationer ===
+## Applikationer 
 
 * Wiki (den här siten) - https://s2.gizur.com/mediawiki/index.php/Main_Page
 * Dokumentserver: https://s2.gizur.com/knowledgetree
@@ -22,7 +22,7 @@
 ** https://s2.gizur.com/testlink/
 
 
-=== Partners, leverantörer och myndigheter ===
+## Partners, leverantörer och myndigheter
 
 * Ekonomirapporter från redovisningsbyrån - https://www.vismaspcs.se/User/Login?ReturnUrl=%2fmin-sida
 * SEB - http://www.seb.se
@@ -33,7 +33,7 @@
 * Spåra laptops och mobiler (bevakningsprogram finns installerade) - http://panel.preyproject.com/
 
 
-=== Test av nya applikationer ===
+## Test av nya applikationer
 
 Endast för test, backuper etc. är inte uppsatt.
 
@@ -47,41 +47,21 @@ Externa tjänster:
 *https://cloud.xeround.com/service/management
 
 
-= ToDo =
+# ToDo
 
 * Setup LDAP for unix on s2 and also for subversion
 
 
-= Kund projekt =
+# Kund projekt
 
-== Mallar ==
+## Mallar
 
 * [[Wiki templates]]
-
-
-== Cikab ==
-
-* [[Nonfood säsong]]
  
-
-= Interna projekt =
-
-Se [[Interna projekt]] för hela listan.
-
-* [[GOM]] - teknisk arkitektur
-* [[Investeringar]]
-* [[Marknadsplan 2012]]
-* [[Website och nyhetsbrev]] - även "grafisk profil"
-* [[Gizur back office]]
-
-* [[High Frequency Trading]] - GHPF
-* [[Applikationsserver]] - App server med modernt GUI och in-memory databas
-* [[EDIINT Server]]
-
 
 * [[ToDo list]]
 
-= Knowledge management =
+# Knowledge management
 
 * [[Change Management]]
 
@@ -155,10 +135,8 @@ Se [[Interna projekt]] för hela listan.
 
 * [[Översättning]]
 
-= Misc =
+# Misc
 
-*[[Main_Page_backup]]
-
-*[[Fritid]]
-
+* [[Main_Page_backup]]
+* [[Fritid]]
 * [[Test]]
