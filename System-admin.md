@@ -82,15 +82,11 @@ Applications
 * [[Alfresco installation routine]]
 * [[OpenDocman installation routine]]
 * [[ProcessMaker]]
-
-
 * [[iptables]]
 * [[apparmor]]
-
 * [[Scalr API]]
 * [[phpunit]]
 * [[nginx config]]
-
 * [[Gizur Scalr installation]]
 * [[Memcached]]
 
