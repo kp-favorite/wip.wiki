@@ -53,9 +53,6 @@ Externa tjänster:
 
 ## Mallar
 
-* [[Wiki templates]]
- 
-
 * [[ToDo list]]
 
 # Knowledge management
