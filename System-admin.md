@@ -1,7 +1,7 @@
-h1. Wiki
+# Wiki
 
 
-h2. ToDo
+# ToDo
 
 * Hardening
 ** Ubuntu guide - for instance firewall
@@ -13,7 +13,8 @@ h2. ToDo
 * New user for pentaho in Java role (currently running as root)
 
 * Create user for cron jobs: scm-jobs, rsync, backup
-<pre>
+
+```text
 # m h  dom mon dow   command
 */10 * * * * /root/scripts/scm-main-dev.sh
 */10 * * * * /root/scripts/scm-main-test.sh
@@ -25,7 +26,7 @@ h2. ToDo
 0,5,10,15,20,25,30,35,40,45,50,55 * * * * /root/scripts/rsync-main.sh
 
 0,5,10,15,20,25,30,35,40,45,50,55 * * * * /etc/webmin/status/monitor.pl
-</pre>
+```
 
 * Log file monitoring using Zabbix
 ** Also read-only user i PHP and MYSQL roles?
@@ -36,7 +37,7 @@ h2. ToDo
 ** check /var/spool/mail and link to /var/mail?
 
 
-h1. Routines
+# Routines
 
 * [[Webmin administration]]
 * [[vTiger Technical routines]] - reset passwords etc.
@@ -48,7 +49,7 @@ h1. Routines
 * [[LDAP routines]]
 
 
-h2.Installation routines
+# Installation routines
 
 Development arch:
 * [[Subversion installation]]
@@ -74,7 +75,7 @@ Applications
 * [[DocuWiki installation]]
 
 
-h2. Testing
+# Testing
 
 * [[Sonar installation]]
 * [[KnowledgeTree installation routine]]
@@ -93,7 +94,8 @@ h2. Testing
 * [[Gizur Scalr installation]]
 * [[Memcached]]
 
-h1. Scalr farms
+
+# Scalr farms
 
 Scalr is used to manage the server park: https://my.scalr.net/
 
