@@ -47,26 +47,18 @@ Externa tjänster:
 # ToDo
 
 * Setup LDAP for unix on s2 and also for subversion
-
-
-# Kund projekt
-
-## Mallar
-
 * [[ToDo list]]
 
 # Knowledge management
 
 * [[Change Management]]
-
 * [[Marknadsbevakning]]
-
 * [[Standardavtal]]
 
 * [[IT resources]] - installation och konfiguration av applikationer och servers
-** [[Gui development]]
-** [[lighttpd]] - "Lighty"
-** [[InMemory]]
+ ** [[Gui development]]
+ ** [[lighttpd]] - "Lighty"
+ ** [[InMemory]]
 ** [[jQuery UI]]
 ** [[OfBiz]]
 ** [[VTigerCRM]]
