@@ -1,0 +1,47 @@
+[[Main_Page]]
+
+
+== Elastic Beanstalk ==
+
+* http://docs.amazonwebservices.com/elasticbeanstalk/latest/dg/Welcome.html
+
+
+=== Setup ===
+
+<pre>
+wget https://s3.amazonaws.com/elasticbeanstalk/cli/AWS-ElasticBeanstalk-CLI-2.0.zip
+unzip -d ~/local/ AWS-ElasticBeanstalk-CLI-2.0.zip 
+cd ~/local/AWS-ElasticBeanstalk-CLI-2.0
+
+nano credentials
+AWSAccessKeyId=Write your AWS access ID
+AWSSecretKey=Write your AWS secret key
+
+chmod 600 credentials
+
+nano ~/.bash_profile
+...
+export AWS_CREDENTIAL_FILE=~/local/AWS-ElasticBeanstalk-CLI-2.0/credentials
+export ELASTICBEANSTALK_URL=https://elasticbeanstalk.eu-west-1.amazonaws.com
+export PATH=$PATH:~/local/AWS-ElasticBeanstalk-CLI-2.0/eb/macosx/python2.7
+
+</pre>
+
+
+Initialize a git repository for Elastic Beanstalk and deploy a first version:
+<pre>
+cd ~/git/<whatever>
+sudo eb init
+sudo eb status
+sudo eb start
+</pre>
+
+== RDS ==
+
+
+* ...
+
+
+== SQS ==
+
+* ...
