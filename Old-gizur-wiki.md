@@ -1,48 +1,5 @@
 Min gamla wiki
 
-## Applikationer 
-
-* Wiki (den här siten) - https://s2.gizur.com/mediawiki/index.php/Main_Page
-* Dokumentserver: https://s2.gizur.com/knowledgetree
-* CRM System
- * Säljstöd - https://s2.gizur.com/vtigercrm/index.php?action=index&module=Home
- * Lista med företag för utskick och telemarketing - https://s2.gizur.com/prospects
-* Publik website - http://www.gizur.com/wp-login.php?redirect_to=http%3A%2F%2Fwww.gizur.com%2Fwp-admin%2F
- * Google Analystics (måste logga in med colmsjo@gmail.com) - https://www.google.com/analytics
-* Infrastruktur och lösenord - [[Gizur IT services]]
-* Lägg upp användare 
- * (LDAP) - https://s2.gizur.com/lam
- * Generera lösenord - https://www.pctools.com/guides/password/
- * Google mail - https://www.google.com/a/cpanel/gizur.com/Dashboard?pli=1
-* Stöd i systemutveckling
- * https://s2.gizur.com/redmine/
- * https://s2.gizur.com/testlink/
-
-
-## Partners, leverantörer och myndigheter
-
-* Ekonomirapporter från redovisningsbyrån - https://www.vismaspcs.se/User/Login?ReturnUrl=%2fmin-sida
-* SEB - http://www.seb.se
-* Texas Capital Bank - https://web8.secureinternetbank.com/pbi_pbi1961/pbi1961.asp?Rt=111017979&LogonBy=connect3&PRMACCESS=Portfolio
-* Skattekonton - https://www1.skatteverket.se/sk/ska/login.do?method=cbt
-
-* Apple - https://itunesconnect.apple.com/WebObjects/iTunesConnect.woa/wa/jumpTo?page=contracts
-* Spåra laptops och mobiler (bevakningsprogram finns installerade) - http://panel.preyproject.com/
-
-
-## Test av nya applikationer
-
-Endast för test, backuper etc. är inte uppsatt.
-
-* Nyhetsbrev - https://lists.gizur.com/lists/admin
-* Mailkampanjverktyg - http://www.mailchimp.com
-* Kopia av public website för test - https://s2.gizur.com/test-gizur.com/wp-admin/
-* Kopia av public website för test - https://s2.gizur.com/dev-gizur-com/wp-admin/
-* Trac, återstår att integrera med subversion -http://s2.gizur.com:8000/ghpf
-
-Externa tjänster:
-*https://cloud.xeround.com/service/management
-
 
 # ToDo
 
