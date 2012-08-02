@@ -26,7 +26,7 @@ sudo git pull
 
 # Level two
 
-Create a new repository on the command line
+## Create a new repository on the command line
 
 ```text
 touch README.md
@@ -50,6 +50,18 @@ Convert a svn repositiry to git
 ```text
  svn2git http://svn.example.com/path/to/repo --rootistrunk
 ```
+
+## Avoid entering username and password (on OSX)
+
+* See https://help.github.com/articles/set-up-git
+
+```text
+curl -s -O http://github-media-downloads.s3.amazonaws.com/osx/git-credential-osxkeychain
+chmod u+x git-credential-osxkeychain
+sudo mv git-credential-osxkeychain /usr/local/git/bin
+git credential-osxkeychain
+```
+
 
 # Wiki
 
