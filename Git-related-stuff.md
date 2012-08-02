@@ -60,6 +60,7 @@ curl -s -O http://github-media-downloads.s3.amazonaws.com/osx/git-credential-osx
 chmod u+x git-credential-osxkeychain
 sudo mv git-credential-osxkeychain /usr/local/git/bin
 git credential-osxkeychain
+git config --global credential.helper osxkeychain
 ```
 
 
