@@ -11,4 +11,4 @@ Contents
 
 [[System Admin]]
 
-[[Old Gizur Wiki]]
+[[Old Wiki]]
