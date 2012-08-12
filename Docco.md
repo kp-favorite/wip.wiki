@@ -14,5 +14,6 @@ easy_install pip
 pip install --upgrade distribute
 pip install pygments
 
+# Node needs to be installed
 sudo npm install docco -g
 ```
