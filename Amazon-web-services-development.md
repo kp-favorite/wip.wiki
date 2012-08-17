@@ -1,12 +1,8 @@
-[[Main_Page]]
-
-
-== Elastic Beanstalk ==
+## Elastic Beanstalk
 
 * http://docs.amazonwebservices.com/elasticbeanstalk/latest/dg/Welcome.html
 
-
-=== Setup ===
+### Setup
 
 <pre>
 wget https://s3.amazonaws.com/elasticbeanstalk/cli/AWS-ElasticBeanstalk-CLI-2.0.zip
@@ -27,14 +23,21 @@ export PATH=$PATH:~/local/AWS-ElasticBeanstalk-CLI-2.0/eb/macosx/python2.7
 
 </pre>
 
-
 Initialize a git repository for Elastic Beanstalk and deploy a first version:
-<pre>
+```
 cd ~/git/<whatever>
+sh ~/local/AWS-ElasticBeanstalk-CLI-2.0/AWSDevTools/Linux/AWSDevTools-RepositorySetup.sh 
+
+```
+
+Start a Elastic Beaanstalk server:
+
+```text
 sudo eb init
 sudo eb status
 sudo eb start
-</pre>
+```
+
 
 == RDS ==
 
