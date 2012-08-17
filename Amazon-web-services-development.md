@@ -28,6 +28,7 @@ Initialize a git repository for Elastic Beanstalk and deploy a first version:
 cd ~/git/<whatever>
 sh ~/local/AWS-ElasticBeanstalk-CLI-2.0/AWSDevTools/Linux/AWSDevTools-RepositorySetup.sh 
 git aws.config
+git aws.push
 ```
 
 Start a Elastic Beaanstalk server:
