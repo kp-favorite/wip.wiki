@@ -8,6 +8,8 @@ _Work In Progress_ is a Blog written by Jonas Colmsjö. It is actually my public
 
 2012-08-10: [[JavaScript Apps]] - HTML and JavaScript has matured and can be used for large scale business critical applications
 
+2012-08-10: [[Shrinking CodeIgniter]]
+
 [[Hosted Issue Tracking]] - Short survey of hosted issue tracking solutions
 
 [[Git related stuff]] - Getting started with git and GitHub
