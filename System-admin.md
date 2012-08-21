@@ -3,38 +3,6 @@
 
 # ToDo
 
-* Hardening
-** Ubuntu guide - for instance firewall
-** AppArmor profiles - immunizing...
-** AIDE
-** Unattended updates
-** /ect/cron.allow
-
-* New user for pentaho in Java role (currently running as root)
-
-* Create user for cron jobs: scm-jobs, rsync, backup
-
-```text
-# m h  dom mon dow   command
-*/10 * * * * /root/scripts/scm-main-dev.sh
-*/10 * * * * /root/scripts/scm-main-test.sh
-*/10 * * * * /root/scripts/scm-main-qa.sh
-@hourly /root/scripts/scm-main-prod.sh
-
-@daily /root/scripts/check_logfiles.pl
-@daily /root/scripts/app-backups.sh
-0,5,10,15,20,25,30,35,40,45,50,55 * * * * /root/scripts/rsync-main.sh
-
-0,5,10,15,20,25,30,35,40,45,50,55 * * * * /etc/webmin/status/monitor.pl
-```
-
-* Log file monitoring using Zabbix
-** Also read-only user i PHP and MYSQL roles?
-
-* Backup Gluster to S3 storage
-
-* Fix that mutt works
-** check /var/spool/mail and link to /var/mail?
 
 
 # Routines
