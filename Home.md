@@ -12,6 +12,8 @@ _Work In Progress_ is a Blog written by Jonas Colmsjö. It is actually my public
 
 [[Hosted Issue Tracking]] - Short survey of hosted issue tracking solutions
 
+[[Amazon-web-services-development]] - Use git to deploy to EBT
+
 [[Git related stuff]] - Getting started with git and GitHub
 
 [[Customized Elastic Beanstalk]]
