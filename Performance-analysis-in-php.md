@@ -29,7 +29,45 @@ xdebug  2.2.1 (stable)  2.1.2 Provides functions for function traces and profili
 I'll install with PECL:
 ```
 sudo pecl install xdebug
-```
 
+...
+
+  +----------------------------------------------------------------------+
+  |                                                                      |
+  |   INSTALLATION INSTRUCTIONS                                          |
+  |   =========================                                          |
+  |                                                                      |
+  |   See http://xdebug.org/install.php#configure-php for instructions   |
+  |   on how to enable Xdebug for PHP.                                   |
+  |                                                                      |
+  |   Documentation is available online as well:                         |
+  |   - A list of all settings:  http://xdebug.org/docs-settings.php     |
+  |   - A list of all functions: http://xdebug.org/docs-functions.php    |
+  |   - Profiling instructions:  http://xdebug.org/docs-profiling2.php   |
+  |   - Remote debugging:        http://xdebug.org/docs-debugger.php     |
+  |                                                                      |
+  |                                                                      |
+  |   NOTE: Please disregard the message                                 |
+  |       You should add "extension=xdebug.so" to php.ini                |
+  |   that is emitted by the PECL installer. This does not work for      |
+  |   Xdebug.                                                            |
+  |                                                                      |
+  +----------------------------------------------------------------------+
+
+
+running: find "/var/tmp/pear-build-rootBt1Sib/install-xdebug-2.2.1" | xargs ls -dils
+145600   4 drwxr-xr-x 3 root root   4096 22 aug 10.22 /var/tmp/pear-build-rootBt1Sib/install-xdebug-2.2.1
+145656   4 drwxr-xr-x 3 root root   4096 22 aug 10.22 /var/tmp/pear-build-rootBt1Sib/install-xdebug-2.2.1/usr
+145657   4 drwxr-xr-x 3 root root   4096 22 aug 10.22 /var/tmp/pear-build-rootBt1Sib/install-xdebug-2.2.1/usr/lib64
+145658   4 drwxr-xr-x 3 root root   4096 22 aug 10.22 /var/tmp/pear-build-rootBt1Sib/install-xdebug-2.2.1/usr/lib64/php
+145659   4 drwxr-xr-x 2 root root   4096 22 aug 10.22 /var/tmp/pear-build-rootBt1Sib/install-xdebug-2.2.1/usr/lib64/php/modules
+145655 768 -rwxr-xr-x 1 root root 785022 22 aug 10.22 /var/tmp/pear-build-rootBt1Sib/install-xdebug-2.2.1/usr/lib64/php/modules/xdebug.so
+
+Build process completed successfully
+Installing '/usr/lib64/php/modules/xdebug.so'
+install ok: channel://pecl.php.net/xdebug-2.2.1
+configuration option "php_ini" is not set to php.ini location
+You should add "extension=xdebug.so" to php.ini
+```
 
 
