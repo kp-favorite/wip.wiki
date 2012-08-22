@@ -4,7 +4,9 @@ xdebug has profiler for performance analysis, I though I'd test this. Documentat
 
 ## Install xdebug
 
-I have a Elastic Beanstalk server running in AWS. Amazon Linux seams to be CentOS/Redhat based soo packages are installed using yum.
+I have a Elastic Beanstalk server running in AWS. Amazon Linux seams to be CentOS/Redhat based soo packages are installed using yum. 
+
+NOTE: You need to assign a keypair to the server in order to be able to login (using the private key in the keypair).
 
 ```
 [ec2-user@ip-10-234-213-53: ~] $ yum search xdebug
