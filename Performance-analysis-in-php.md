@@ -84,6 +84,7 @@ sudo nano /etc/php.d/xdebug.ini
 xdebug.profiler_enable = 1
 xdebug.profiler_output_dir = /var/log/httpd/
 
-
 sudo service httpd restart
 ```
+
+I had problems restarting apache (httpd) so I tried to do a reboot (sudo reboot).
