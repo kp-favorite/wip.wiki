@@ -79,7 +79,6 @@ You should add "extension=xdebug.so" to php.ini
 
 ## Configure the profiler
 
-
 ```
 sudo nano /etc/php.d/xdebug.ini
 
@@ -90,3 +89,19 @@ sudo service httpd restart
 ```
 
 I had problems restarting apache (httpd) so I tried to do a reboot (sudo reboot).
+
+
+## View profiler files
+
+Run some scenarios you want to profile. Then, login to the EBT server and download the cachgrind files that are in the /var/log/httpd folder (as specified above).
+
+The server has s3put installed, just run: 
+```
+s3put -a <ACCESS KEY> -s <SECRET LEY> -b <BUCKET NAME> /var/log/httpd/cachegrind.out.nnnnn
+```
+
+Install a tool that can view cachegrind files, I'm using qcachegrind on OSX
+```
+brew install qcachegrind
+```
+
