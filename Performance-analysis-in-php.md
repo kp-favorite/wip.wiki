@@ -14,7 +14,7 @@ php-pecl-xdebug.x86_64 : PECL package for debugging PHP scripts
 
 ```
 
-xdebug is available as a PECL package so itcan probably be installed with pecl as well:
+xdebug is available as a PECL package so itcan probably be installed with PECL as well:
 ```
 [ec2-user@ip-10-234-213-53: ~] $ pecl search xdebug
 WARNING: channel "pecl.php.net" has updated its protocols, use "pecl channel-update pecl.php.net" to update
@@ -26,7 +26,7 @@ xdebug  2.2.1 (stable)  2.1.2 Provides functions for function traces and profili
 ```
 
 
-I'll install with pecl:
+I'll install with PECL:
 ```
 sudo pecl install xdebug
 ```
