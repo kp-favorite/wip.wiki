@@ -1,4 +1,8 @@
-xdebug has profiler for performance analysis, I though I'd test this. I have a Elastic Beanstalk server running in AWS. Amazon Linux seams to be CentOS/Redhat based soo packages are installed using yum.
+xdebug has profiler for performance analysis, I though I'd test this. Documentation:
+
+ * http://xdebug.org/docs/profiler
+
+I have a Elastic Beanstalk server running in AWS. Amazon Linux seams to be CentOS/Redhat based soo packages are installed using yum.
 
 
 ```
@@ -69,5 +73,4 @@ install ok: channel://pecl.php.net/xdebug-2.2.1
 configuration option "php_ini" is not set to php.ini location
 You should add "extension=xdebug.so" to php.ini
 ```
-
 
