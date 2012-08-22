@@ -100,8 +100,11 @@ The server has s3put installed, just run:
 s3put -a <ACCESS KEY> -s <SECRET LEY> -b <BUCKET NAME> /var/log/httpd/cachegrind.out.nnnnn
 ```
 
-Install a tool that can view cachegrind files, I'm using qcachegrind on OSX
+Install a tool that can view cachegrind files, I'm using qcachegrind on OSX (assuming you have brew installed):
 ```
 brew install qcachegrind
+
+qcachegrind &
 ```
 
+Now you can open the files cachegrind files
