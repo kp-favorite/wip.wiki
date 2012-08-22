@@ -107,4 +107,4 @@ brew install qcachegrind
 qcachegrind &
 ```
 
-Now you can open the files cachegrind files
+Now you can open the cachegrind files.
