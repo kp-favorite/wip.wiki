@@ -26,9 +26,9 @@ export PATH=$PATH:~/local/AWS-ElasticBeanstalk-CLI-2.0/eb/macosx/python2.7
 Start a Elastic Beaanstalk server:
 
 ```text
-sudo eb init
-sudo eb status
-sudo eb start
+eb init
+eb status
+eb start
 ```
 
 
