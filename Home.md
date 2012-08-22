@@ -1,5 +1,7 @@
 _Work In Progress_ is a Blog written by Jonas Colmsjö. It is actually my public playground with misc. notes and things I'm working on. Feel free to poke around...
 
+2012-08-22: [[Performance analysis in PHP]]
+
 2012-08-15: [[Setup apex urls like gizur.com]]
 
 2012-08-15: [[Create mirror using wget]]
