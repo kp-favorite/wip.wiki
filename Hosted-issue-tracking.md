@@ -2,6 +2,14 @@ Hosted Issue Tracking
 ====================
 
 
+Background
+---------
+
+Have github for $25/month, 10 private repositories:
+
+  * 20 private repositories costs $50/month
+
+
 Requirements
 -----------
 
