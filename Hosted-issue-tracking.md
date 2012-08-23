@@ -45,6 +45,28 @@ Probably the leader at the moment. $10/month for 10 developers with a free trail
 
 I think I'll test this one...
 
+
+### Assembla.com
+
+Similar to Github bus supports SVN, Mercurial etc:
+
+ * Issues
+ * Has module for time reports
+ * Seams a bit difficult to navigate
+ * Free git repositories up to 1GB
+ * $49/month for 40 users, 20GB ($19/month for 20 users and 2 GB)
+
+
+### Clarizen
+
+Scheduling similar to MS Project:
+
+ * Can import project files
+ * Has several templates (IT, SCRUM, Product dev. etc)
+ * Has module for time reposts
+ * $25/user/month
+
+
 ### Google Code
 
 
