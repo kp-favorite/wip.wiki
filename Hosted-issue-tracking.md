@@ -57,7 +57,7 @@ Similar to Github bus supports SVN, Mercurial etc:
  * $49/month for 40 users, 20GB ($19/month for 20 users and 2 GB)
 
 
-### Clarizen
+### Clarizen.com
 
 Scheduling similar to MS Project:
 
