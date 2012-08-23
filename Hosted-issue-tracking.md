@@ -45,7 +45,7 @@ Probably the leader at the moment. $10/month for 10 developers with a free trail
 
 I think I'll test this one...
 
- * Needs Tempo addon for time reporting
+ * Needs Tempo addon for time reporting, $10/month for 10 users
 
 ### Assembla.com
 
