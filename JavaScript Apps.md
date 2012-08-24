@@ -9,7 +9,7 @@ Browsers, the new operating systems, are also all but easy to work with, often b
 
 Nevertheless, it is possible to develop solid, large scale applications if you have a sound development methodology and take care to write code that is compatible cross browsers. There are also libraries, such as jQuery, that are of great help.
 
-At least three things are needed when developing web applications:
+At least four things are needed when developing web applications:
 
 1. A methdology for unit testing and logging 
 1. A modular design
