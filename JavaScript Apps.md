@@ -5,7 +5,7 @@ HTML and JavaScript has matured and are quickly becoming a common platform devel
 
 Here I'll take a deep dive into to details of JavaScript. You'll see that JavaScript actually has very little in common with Java other than the syntax being  C-like. JavaScript is protoype based object oriented language similar to Scheme and is well suited for so called functional programming. _This means that it does take some effort to understand the quirks of the language and the libraries often used together with it_.
 
-Browsers, the new operating systems, are all also but easy to work with, often behaving differently and oriented around a complex Document Object Model Tree (DOM Tree).
+Browsers, the new operating systems, are also all but easy to work with, often behaving differently and oriented around a complex Document Object Model Tree (DOM Tree).
 
 Nevertheless, it is possible to develop solid, large scale applications if you have a sound development methodology and take care to write code that is compatible cross browsers. There are also libraries, such as jQuery, that are of great help.
 
