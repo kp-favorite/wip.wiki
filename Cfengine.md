@@ -117,6 +117,6 @@ sudo crontab -e
 
 # Getting started with configurations
 
-The learning curve for cfengine seams rather steep. 
+The learning curve for cfengine seams rather steep. I started with reading this crash course: https://cfengine.com/manuals/cf3-Reference#A-simple-crash-course
 
- * https://cfengine.com/manuals/cf3-solutions/
+Then take a look at this: https://cfengine.com/manuals/cf3-solutions/
