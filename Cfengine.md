@@ -74,6 +74,26 @@ ps -ef | grep cf
 sudo cf-agent --verbose 
 ```
 
+### Troubleshooting
+
+```
+sudo cf-agent --verbose 
+...
+cf3> SERIOUS SECURITY ALERT: path race exploited in recursion to/from /var/lib/cfengine3/inputs. Not safe for agent to continue - aborting
+```
+
+Found this: https://bugs.launchpad.net/ubuntu/+source/cfengine3/+bug/646777
+
+```
+ls -al /var/lib/cfengine3/inputs
+
+# Update the config file and replace /var/lib/cfengine3/inputs with /etc/cfengine3
+sudo nano /etc/cfengine3/update.cf
+
+
+
+```
+
 ## Setup policy server (also in the master/policy server)
 
 The commercial edition seams to be necessary for this to work:
