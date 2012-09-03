@@ -24,7 +24,6 @@ Development arch:
 * [[Developer server]]
 
 Execution arch:
-* [[Basic setup]]
 * [[Hardening ubuntu]]
 * [[LDAP configuration]]
 * [[Ubuntu LDAP client]]
