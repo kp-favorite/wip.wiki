@@ -9,7 +9,7 @@ sudo apt-get install cfengine3
 sudo ls /etc/cfengine3/
 ls /var/lib/cfengine3/
 
-nano /var/lib/cfengine3/inputs/hello.cf
+sudo nano /var/lib/cfengine3/inputs/hello.cf
 body common control  
 {
 bundlesequence => { "test" };
@@ -23,7 +23,7 @@ reports:
 }
 
 # Fix permission
-chmod og-rwx /var/lib/cfengine3/inputs/hello.cf 
+sudo chmod og-rwx /var/lib/cfengine3/inputs/hello.cf 
 
 # Should not show anything
 sudo cf-promises -f /var/lib/cfengine3/inputs/hello.cf
