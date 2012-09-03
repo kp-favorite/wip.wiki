@@ -46,9 +46,14 @@ sudo cf-agent -f /var/lib/cfengine3/inputs/hello.cf
 Example files are shipped with the installation:
 
 ```
-ls /usr/share/doc/cfengine3/examples/
 
 more /usr/share/doc/cfengine3/README.Debian 
+
+ls /usr/share/doc/cfengine3/examples/
+
+sudo cp /usr/share/doc/cfengine3/examples/* /etc/cfengine3/
+
+sudo nano /etc/cfengine3/site.cf
 
 ```
 
