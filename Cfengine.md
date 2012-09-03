@@ -119,4 +119,11 @@ sudo crontab -e
 
 The learning curve for cfengine seams rather steep. I started with reading this crash course: https://cfengine.com/manuals/cf3-Reference#A-simple-crash-course
 
+You should now be familiar with these concepts:
+
+ 1. promiser-type
+ 1. associations - are used by the promiser-type
+ 1. promiser - the abstract object making the promise
+ 1. promisee - the abstract object to whom the promise is made
+
 Then take a look at this: https://cfengine.com/manuals/cf3-solutions/
