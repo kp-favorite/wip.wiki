@@ -23,7 +23,18 @@ We'll take a look at these things going forward:
 1. [[JavaScript Routing]] - taking a look at crossroads.js and Hasher
 1. [[JavaScript MVC frameworks]] - taking a look at backbone.js
 
+
+## UI Framework
+
+The framework used by twitter, boostrap, is open source and available for everyone to use. This framework manages rendering mobiles, tablets and web browsers. See the Boostrap-Example files here:
+
+* https://github.com/colmsjo/wip/tree/master/JavaScript
+
+The library is downloaded here:
+
+ * http://twitter.github.com/bootstrap/
+
+
 ## Things to check out
 
-* http://twitter.github.com/bootstrap/
 * http://net.tutsplus.com/tutorials/javascript-ajax/building-and-testing-a-backbone-app/
