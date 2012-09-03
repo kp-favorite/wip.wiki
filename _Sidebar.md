@@ -12,3 +12,5 @@ Contents
 [[System Admin]]
 
 [[Old Wiki]]
+
+[[Technical Architecutre]]
