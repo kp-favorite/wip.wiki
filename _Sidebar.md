@@ -13,4 +13,4 @@ Contents
 
 [[Old Wiki]]
 
-[[Technical Architecutre]]
+[[Technical Architecture]]
