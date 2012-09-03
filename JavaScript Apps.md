@@ -23,6 +23,7 @@ We'll take a look at these things going forward:
 1. [[JavaScript Routing]] - taking a look at crossroads.js and Hasher
 1. [[JavaScript MVC frameworks]] - taking a look at backbone.js
 
-## Articles to check out
+## Things to check out
 
+* http://twitter.github.com/bootstrap/
 * http://net.tutsplus.com/tutorials/javascript-ajax/building-and-testing-a-backbone-app/
