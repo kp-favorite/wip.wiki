@@ -36,7 +36,7 @@ sudo cf-agent -f /var/lib/cfengine3/inputs/hello.cf
 
 Setup policy server (also in the master/policy server)
 <pre>
-sudo cf-agent --bootstrap --policy-server <IP-adress>
+sudo cf-agent --bootstrap --policy-server 'IP-adress'
 
 </pre>
 
