@@ -47,6 +47,9 @@ Example files are shipped with the installation:
 
 ```
 ls /usr/share/doc/cfengine3/examples/
+
+more /usr/share/doc/cfengine3/README.Debian 
+
 ```
 
 <pre>
