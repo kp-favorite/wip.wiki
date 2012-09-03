@@ -9,6 +9,8 @@
  * https://cfengine.com/forum/list.php?3
  * http://prefetch.net/blog/index.php/category/cfengine/
 
+ * http://watson-wilson.ca/2011/05/cfengine-3-cookbook-begins.html
+ * http://www.verticalsysadmin.com/cfengine/beginning_examples/
 
 ## Installation
 
