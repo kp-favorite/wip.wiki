@@ -1,7 +1,14 @@
 # Cfengine
 
-* http://cfengine.com/manuals/cf3-quickstart
-* https://cfengine.com/manuals/cf3-tutorial#
+## Resources
+
+ * http://cfengine.com/manuals/cf3-quickstart
+ * https://cfengine.com/manuals/cf3-tutorial#
+ * https://cfengine.com/forum/list.php?3
+ * http://prefetch.net/blog/index.php/category/cfengine/
+
+
+## Installation
 
 <pre>
 sudo apt-get install cfengine3
@@ -50,12 +57,6 @@ cf-agent was not able to get confirmation of promises from cf-promises, so going
 Can't stat file "/var/lib/cfengine3/inputs/failsafe.cf" for parsing
  !!! System error for stat: "No such file or directory"
 ```
-
-Found this link:
-
- * http://prefetch.net/blog/index.php/2010/07/02/cfengine-3-tutorial-part-4-client-failsafe-cf-and-update-cf/
- * http://prefetch.net/blog/index.php/category/cfengine/
-
 
 
 Start daemons
