@@ -142,4 +142,13 @@ type:
             attribute_n => value_n;
 ```
 
-Then take a look at this: https://cfengine.com/manuals/cf3-solutions/
+You should also have learned the best practices when writing promises:
+```
+    comment => "Update the configuration from a master server",
+    handle     => "update_policy",
+
+    depends_on => {"serve_updates"},
+
+```
+
+Now take a look at this: https://cfengine.com/manuals/cf3-solutions/
