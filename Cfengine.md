@@ -57,7 +57,17 @@ sudo cp /usr/share/doc/cfengine3/examples/* /etc/cfengine3/
 
 sudo nano /etc/cfengine3/site.cf
 
+sudo vi /etc/default/cfengine3
+...
+RUN_CFMONITORD=1
+RUN_CFSERVERD=1
+RUN_CFEXECD=1
+
 sudo /etc/init.d/cfengine3 start
+
+ps -ef | grep cf
+
+cf-agent --verbose 
 ```
 
 <pre>
@@ -76,7 +86,7 @@ Can't stat file "/var/lib/cfengine3/inputs/failsafe.cf" for parsing
 ```
 
 
-Start daemons
+### Another try: Start daemons
 
 * http://givemeit.com/content/cfengine3-ubuntu
 
