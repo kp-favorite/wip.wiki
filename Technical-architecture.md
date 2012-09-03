@@ -1,7 +1,6 @@
-[[wiki]]
+These pages describes an outdated architecture for Gizur OM. These pages are kept for reference.
 
 # Technical Architecture
-
 
 ## Overview
 
