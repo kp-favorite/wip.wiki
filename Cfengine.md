@@ -34,11 +34,28 @@ sudo cf-agent -f /var/lib/cfengine3/inputs/hello.cf
 
 
 
-Setup policy server (also in the master/policy server)
+## Setup policy server (also in the master/policy server)
+
 <pre>
 sudo cf-agent --bootstrap --policy-server 'IP-adress'
-
 </pre>
+
+### Troubleshooting
+
+```
+ubuntu@ip-10-229-78-246:~$ sudo cf-agent --bootstrap --policy-server localhost
+There is no readable input file at ./failsafe.cf
+ !!! System error for stat: "No such file or directory"
+cf-agent was not able to get confirmation of promises from cf-promises, so going to failsafe
+Can't stat file "/var/lib/cfengine3/inputs/failsafe.cf" for parsing
+ !!! System error for stat: "No such file or directory"
+```
+
+Found this link:
+http://prefetch.net/blog/index.php/2010/07/02/cfengine-3-tutorial-part-4-client-failsafe-cf-and-update-cf/
+
+
+
 
 Start daemons
 
@@ -67,4 +84,3 @@ sudo crontab -e
 The learning curve for cfengine seams rather steep. 
 
  * https://cfengine.com/manuals/cf3-solutions/
-
