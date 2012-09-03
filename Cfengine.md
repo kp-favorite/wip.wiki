@@ -55,6 +55,7 @@ sudo cp /usr/share/doc/cfengine3/examples/* /etc/cfengine3/
 
 sudo nano /etc/cfengine3/site.cf
 
+sudo /etc/init.d/cfengine3 start
 ```
 
 <pre>
