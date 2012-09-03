@@ -1,22 +1,22 @@
 [[wiki]] > [[Technical Architecture]]
 
 
-h1. Overview
+# Overview
 
 The Execution Architecture consists of the following components:
-* Apache running PHP
-* MySQL
-* RabbitMQ
-* GlusterFS
-* LDAP catalogue
+ * Apache running PHP
+ * MySQL
+ * RabbitMQ
+ * GlusterFS
+ * LDAP catalogue
 
 
 
-h1. Scalr Roles
+# Scalr Roles
 
-h2. Common setup for all custom roles
+## Common setup for all custom roles
 
-h3. Generic
+### Generic
 
 Open port 10000 in the role in Scalr.
 
@@ -99,7 +99,7 @@ ypdomainname gizurcloud.com.
 </pre>
 
 
-h3. webmin
+### webmin
 
 * Download: http://www.ubuntu.com/server/get-ubuntu/download
 * Setup guide: https://help.ubuntu.com/community/UEC/CDInstall
@@ -147,7 +147,7 @@ Setup:
 There seams to be a problem with starting webmin at boot on ubuntu 10.04. It works on ubuntu 11.10 though.
 
 
-h3. s3cmd
+### s3cmd
 
 
 <pre>
@@ -157,7 +157,7 @@ sudo s3cmd --configure
 </pre>
 
 
-h2. Frontend Scalr roles
+## Frontend Scalr roles
 
 Frontend roles can acccess the MySQL backend roles as well as the Gluster cluster.
 
@@ -179,7 +179,7 @@ Use rsync to copy data from the local drive to the gluster server. See above.
 
 
 
-h3. Apache & PHP
+### Apache & PHP
 
 Standard Scalr role
 
@@ -187,7 +187,7 @@ PHP/MySQL [[Execution Architecture Design]]
 PHP/MySQL [[Execution Architecture Installation]]
 
 
-h3. Java frontend role
+### Java frontend role
 
 Use for Enterprise Service Bus, ESB (UltraESB).
 
@@ -199,7 +199,7 @@ Use for Pentaho for Reporting and ETL (includes Kettle ETL tool):
 [[NFS client installation routine]] - NOT USED, See Gluster/NFS client above
 
 
-h3. Subversion role
+### Subversion role
 
 Use for:
 * Subversion (running Apache and mount Gluster filesystem)
@@ -207,9 +207,9 @@ Use for:
 * ftp server
 
 
-h2. Backend Scalr roles
+# Backend Scalr roles
 
-h2. MySQL
+## MySQL
 
 Standard Scalr role
 
@@ -217,7 +217,7 @@ PHP/MySQL [[Execution Architecture Design]]
 PHP/MySQL [[Execution Architecture Installation]]
 
 
-h2. GlusterFS
+## GlusterFS
 
 
 [[Backend installation routines]] - NFS server isn't used
@@ -225,7 +225,7 @@ h2. GlusterFS
 [[GlusterFS installation routine]]
 
 
-h2. RabbitMQ
+## RabbitMQ
 
 Standard Scalr role is used.
 
@@ -234,7 +234,7 @@ Standard Scalr role is used.
 [[RabbitMQ configuration routine]]
  
 
-h1. Integration
+# Integration
 
 An Enterprise Service Bus will be used for integration. Integration scenarios includes:
 * Between Gizur PHP/MySQL applications 
@@ -247,7 +247,7 @@ Integration using batch processes sending files will likely often be the case. E
 
 
 
-h1. Client portal architecture
+# Client portal architecture
 
 vTiger is the first application installed in the GizurCloud. A number of applications for different purposes will be installed:
 * OrangeHRM for HR
