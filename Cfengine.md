@@ -1,8 +1,7 @@
-h1. Cfengine
+# Cfengine
 
 * http://cfengine.com/manuals/cf3-quickstart
 * https://cfengine.com/manuals/cf3-tutorial#
-
 
 <pre>
 sudo apt-get install cfengine3
@@ -60,3 +59,12 @@ cf-agent --verbose
 sudo crontab -e
 0,5,10,15,20,25,30,35,40,45,50,55 * * * * /usr/sbin/cf-execd -F <PATH>
 </pre>
+
+
+
+# Getting started 
+
+The learning curve for cfengine seams rather steep. 
+
+ * https://cfengine.com/manuals/cf3-solutions/
+
