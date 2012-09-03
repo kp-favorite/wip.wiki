@@ -90,9 +90,13 @@ ls -al /var/lib/cfengine3/inputs
 # Update the config file and replace /var/lib/cfengine3/inputs with /etc/cfengine3
 sudo nano /etc/cfengine3/update.cf
 
-
-
+sudo cf-agent --verbose
+...
+cf3> Outcome of version (not specified) (agent-0): Promises observed to be kept 56%, Promises repaired 44%, Promises not repaired 0%
 ```
+
+Now it seams to work better. I have no clue with the exmample files we copied actually do though...
+
 
 ## Setup policy server (also in the master/policy server)
 
@@ -102,34 +106,9 @@ The commercial edition seams to be necessary for this to work:
 sudo cf-agent --verbose --bootstrap --policy-server 'IP-adress'
 </pre>
 
-### Troubleshooting
-
-```
-ubuntu@ip-10-229-78-246:~$ sudo cf-agent --bootstrap --policy-server localhost
-There is no readable input file at ./failsafe.cf
- !!! System error for stat: "No such file or directory"
-cf-agent was not able to get confirmation of promises from cf-promises, so going to failsafe
-Can't stat file "/var/lib/cfengine3/inputs/failsafe.cf" for parsing
- !!! System error for stat: "No such file or directory"
-```
-
-
-### Another try: Start daemons
-
-* http://givemeit.com/content/cfengine3-ubuntu
+## Schedule jobs to run every 5 minutes
 
 <pre>
-cd /etc/cfengine3
-sudo mv hello.cf promises.cf
-
-sudo vi /etc/default/cfengine3
-
-sudo /etc/init.d/cfengine3 start
-
-ps -ef | grep cf
-
-cf-agent --verbose 
-
 sudo crontab -e
 0,5,10,15,20,25,30,35,40,45,50,55 * * * * /usr/sbin/cf-execd -F <PATH>
 </pre>
