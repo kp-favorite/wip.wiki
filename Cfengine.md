@@ -4,6 +4,7 @@
 
  * http://cfengine.com/manuals/cf3-quickstart
  * https://cfengine.com/manuals/cf3-tutorial#
+ * https://cfengine.com/manuals/cf3-solutions/
  * http://www.cfengine.org/manuals/cf3-reference.html
 
  * https://cfengine.com/forum/list.php?3
