@@ -154,4 +154,10 @@ You should also have learned the best practices when writing promises:
 
 ```
 
+Show avsilande classes:
+```
+sudo cf-promises -v
+```
+
+
 Now take a look at this: https://cfengine.com/manuals/cf3-solutions/
