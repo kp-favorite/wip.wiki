@@ -115,7 +115,7 @@ sudo crontab -e
 
 
 
-# Getting started 
+# Getting started with configurations
 
 The learning curve for cfengine seams rather steep. 
 
