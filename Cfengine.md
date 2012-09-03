@@ -126,4 +126,20 @@ You should now be familiar with these concepts:
  1. promiser - the abstract object making the promise
  1. promisee - the abstract object to whom the promise is made
 
+
+Generalized syntax:
+
+```
+type:
+     
+        classes::
+     
+         "promiser" -> { "promisee1", "promisee2", ... }
+     
+            attribute_1 => value_1,
+            attribute_2 => value_2,
+            ...
+            attribute_n => value_n;
+```
+
 Then take a look at this: https://cfengine.com/manuals/cf3-solutions/
