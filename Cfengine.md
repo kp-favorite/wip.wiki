@@ -47,7 +47,7 @@ sudo cf-agent -f /var/lib/cfengine3/inputs/hello.cf
 
 
 
-## Setup policy server (also in the master/policy server)
+## Start daemons
 
 Example files are shipped with the installation:
 
@@ -74,8 +74,12 @@ ps -ef | grep cf
 sudo cf-agent --verbose 
 ```
 
+## Setup policy server (also in the master/policy server)
+
+The commercial edition seams to be necessary for this to work:
+
 <pre>
-sudo cf-agent --bootstrap --policy-server 'IP-adress'
+sudo cf-agent --verbose --bootstrap --policy-server 'IP-adress'
 </pre>
 
 ### Troubleshooting
