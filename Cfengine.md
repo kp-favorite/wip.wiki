@@ -12,6 +12,10 @@
 
 ## Installation
 
+I'm using Ubuntu 12.04. 
+
+NOTE: Make sure you don't miss the `sudo` command. The command will run as user ubuntu otherwise and use input files from the .cfagent folder in the home directory
+
 <pre>
 sudo apt-get install cfengine3
 
@@ -67,7 +71,7 @@ sudo /etc/init.d/cfengine3 start
 
 ps -ef | grep cf
 
-cf-agent --verbose 
+sudo cf-agent --verbose 
 ```
 
 <pre>
