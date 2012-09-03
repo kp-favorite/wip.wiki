@@ -161,11 +161,11 @@ sudo cf-promises -v
 
 Types of hosts:
 
- * agent - Keeps promisis in common and agent
+ * cf-agent - Keeps promisis in common and agent
  * execd - Runs agent and also keeps promisis in common
  * monitord - keeps promisis in common and monitor
  * serverd - Keeps promisis in common and server
-
+ * cf-report - print reports from the cfengine database, keeps promisis in common
 
 
 Now take a look at this: https://cfengine.com/manuals/cf3-solutions/
