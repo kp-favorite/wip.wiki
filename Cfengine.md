@@ -52,8 +52,9 @@ Can't stat file "/var/lib/cfengine3/inputs/failsafe.cf" for parsing
 ```
 
 Found this link:
-http://prefetch.net/blog/index.php/2010/07/02/cfengine-3-tutorial-part-4-client-failsafe-cf-and-update-cf/
 
+ * http://prefetch.net/blog/index.php/2010/07/02/cfengine-3-tutorial-part-4-client-failsafe-cf-and-update-cf/
+ * http://prefetch.net/blog/index.php/category/cfengine/
 
 
 
