@@ -108,7 +108,7 @@ reports:
 cf-key
 
 # Need to copy binaries
-cp /var/cfengine/bin/cf-* ~/.cfagent/bin
+cp /var/lib/cfengine3/bin/cf-* ~/.cfagent/bin
 
 # Fix permissions
 chmod go-rwx promisis.cf 
