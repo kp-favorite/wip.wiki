@@ -11,6 +11,8 @@
  * http://watson-wilson.ca/2011/05/cfengine-3-cookbook-begins.html
  * http://www.verticalsysadmin.com/cfengine/beginning_examples/
 
+ * https://cfengine.com/manuals_files/cfengine_stdlib.cf
+
 
 ## Contents
 
