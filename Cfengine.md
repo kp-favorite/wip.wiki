@@ -13,13 +13,16 @@
 
  * https://cfengine.com/manuals_files/cfengine_stdlib.cf
 
+git related:
+ * http://unix-heaven.org/node/53 - Also good intro to failsafe.cf etc.
+ * http://www.inventati.org/config-docs/readme.html
+
 
 ## Contents
 
 * [[Cfengine installation]]
 * [[Cfengine language intro]]
 * [[Cfengine server basic setup]]
-
 
 
 
