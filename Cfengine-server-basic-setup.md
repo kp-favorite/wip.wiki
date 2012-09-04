@@ -89,7 +89,7 @@ body common control {
     };
 
     inputs => {
-        "cfengine_stdlib.cf",
+        "/etc/cfengine3/cfengine_stdlib.cf",
     };
 }
 
