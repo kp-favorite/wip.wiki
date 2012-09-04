@@ -102,7 +102,7 @@ reports:
 }
 ```
 
-
+Make intial setup for the ubuntu user and execute:
 ```
 # Need a keypair, only needs to be done once per user
 cf-key
@@ -125,6 +125,29 @@ cf-promises -f ~/promisis.cf
 
 # Hello world!
 cf-agent -Kv -f ~/promisis.cf
+```
+
+The output looks like this:
+
+```
+...
+cf3>     .........................................................
+cf3>     Promise handle: 
+cf3>     Promise made by: Hello world!
+cf3>     .........................................................
+cf3> 
+cf3> Report: Hello world!
+cf3> R: Hello world!
+cf3> 
+cf3>      +  Private classes augmented:
+cf3> 
+cf3>      -  Private classes diminished:
+...
+cf3> Outcome of version (not specified) (agent-0): Promises observed to be kept 0%, Promises repaired 100%, Promises not repaired 0%
+cf3> Estimated system complexity as touched objects = 0, for 1 promises
+cf3>  -> Writing last-seen observations
+cf3>  -> Keyring is empty
+cf3>  -> No lock purging scheduled
 ```
 
 ## Set timezone
