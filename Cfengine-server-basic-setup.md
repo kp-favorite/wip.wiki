@@ -104,6 +104,10 @@ reports:
 
 
 ```
+# Need a keypair, only needs to be done once per user
+cf-key
+
+# Hello world!
 cf-agent -Kv -f promisis.cf
 ```
 
