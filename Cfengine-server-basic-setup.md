@@ -215,6 +215,14 @@ classes:
 commands:
 
   "cd /etc/cfengine3 && /usr/bin/git"
+     args => "pull",
+     contain => standard;
+}
+
+body contain standard
+{
+exec_owner => "root";
+useshell => "true";
 }
 ```
 
