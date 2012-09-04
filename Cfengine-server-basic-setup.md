@@ -159,3 +159,26 @@ The timezone for the server can be set with the command `dpkg-reconfigure tzdata
 sudo sh -c 'echo "Europe/Stockholm" > /etc/timezone'  
 sudo sh -c 'dpkg-reconfigure -f noninteractive tzdata'
 ```
+
+## Install webmin
+
+
+Make promises out of this:
+
+```
+sudo nano /etc/apt/sources.list
+
+deb http://download.webmin.com/download/repository sarge contrib
+deb http://webmin.mirror.somersettechsolutions.co.uk/repository sarge contrib
+
+
+cd /root
+wget http://www.webmin.com/jcameron-key.asc
+apt-key add jcameron-key.asc
+
+apt-get update
+apt-get install webmin
+```
+
+
+
