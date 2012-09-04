@@ -110,6 +110,9 @@ cf-key
 # Fix permissions
 chmod go-rwx promisis.cf 
 
+# Make include file readble for everyone
+sudo -s 'chmod a+r /etc/cfengine3/cfengine_stdlib.cf'
+
 # Validate file
 cf-promises -f ~/promisis.cf 
 
