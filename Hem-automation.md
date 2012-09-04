@@ -1,7 +1,11 @@
 [[Main_Page]] > [[Fritid]]
 
+# Siter
 
-= Hem automation =
+* http://www.cocoontech.com/portal/
+* http://www.engadget.com/2011/05/10/google-announces-android-at-home-framework/
+
+# Hem automation
 
 Standarder:
 * LightwaveRF
@@ -21,14 +25,13 @@ Programvara:
 
 iPhone HA artikel - http://ulanoff.com/blogs/automation/iphone-apps/
 
-=== Etablerade / gamla system ===
+## Etablerade / gamla system
 
 * Creston
 * AMX
 * CUE
 
-
-== Gullholmen ==
+## Gullholmen
 
 ALt 1 - KNX:
 * Fläktlös PC - c:a 2.500 (http://mini-itx.se/datorerpassivaflaktlosa-c-64_181.html)
@@ -43,7 +46,7 @@ Alt. 3:
 * Duwi brutare -700, finns för 300
 
 
-== Garaget hemma ==
+# Garaget hemma
 
 * alt 1: Klocktermostat
 **http://www.conrad.se/
@@ -51,8 +54,7 @@ Alt. 3:
 ** http://www.eurox10.com/Product/Micromodules/Actuators/AW12.htm
 ** Micasa Verde - Vera 2
 
-
-== Kontoret ==
+# Kontoret
 
 Använd Z-wave:
 * Vera 2 - 2.600
@@ -68,7 +70,7 @@ Använd Z-wave:
 SUMMA 6.300
 
 
-== Länkar ==
+# Länkar
 
 * http://smartahus.se/
 * https://kjell.se
