@@ -78,6 +78,27 @@ body runagent control {
 
 ```
 
+## Hello world
+
+Put his in /home/ubuntu/promises.cf
+```
+body common control {
+
+    bundlesequence => {
+        "recipe",
+    };
+
+    inputs => {
+        "cfengine_stdlib.cf",
+    };
+}
+
+bundle agent recipe {
+
+ # Recipe promise here
+}
+```
+
 ## Set timezone
 
 The timezone for the server can be set with the command `dpkg-reconfigure tzdata`. It is also possible to set the timezone noninteractive.
