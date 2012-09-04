@@ -1,21 +1,19 @@
-[[Main_Page]] > [[Fritid]]
+[[wiki]] > [[Fritid]]
 
 
-
-== Siter ==
+# Siter
 
 * http://www.magnumphotos.com/
 * http://lens.blogs.nytimes.com/
 * http://www.outdoorphotographer.com/
 
-
-=== Rengöring ===
+# Rengöring
 
 * http://www.cleaningdigitalcameras.com/
 * http://www.photosol.com/store/pc/viewCategories.asp?idCategory=2
 
 
-== Montering ==
+# Montering
 
 * http://www.photax.se/
 * http://www.fotografiska.org/2009/05/artikel-montering-av-bilder/
@@ -24,7 +22,7 @@
 * http://www.crimoram.se/dept/Tavelramar-tomma-ramar_84639/SWE/SEK
 
 
-== Kameror ==
+# Kameror
 
 Funktioner:
 * AE bracketing (Gaffling) - 3 bilder 2EV eller 5 bilder 1EV
@@ -61,20 +59,19 @@ Fuji X-Pro1:
 * långsam autofocus
 
 
-
-== Photo editing ==
+# Photo editing
 
 [[Black and White]]
 
 
-== HDR ==
+# HDR
 
-=== Teknik ===
+## Teknik
 
 * http://digitalfoto.fpgroup.se/default.asp?id=419&sida=1035
 
 
-=== Program  ===
+## Program 
 
 * http://wiki.panotools.org/HDR_Software_overview
 * http://photography-on-the.net/forum/showthread.php?t=563543

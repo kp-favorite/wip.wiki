@@ -14,3 +14,7 @@ Contents
 [[Old Wiki]]
 
 [[Technical Architecture]]
+
+----
+
+[[Fritid]]
