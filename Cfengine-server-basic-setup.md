@@ -194,8 +194,11 @@ ssh-keygen -t rsa -C "your_email@youremail.com"
 # Add SSH key to github (or whatever git host you are using)
 ssh -T git@github.com
 
+# Pu the keys in the root account
+sudo sh -c "cp /home/ubuntu/.ssh/id_rsa* /root/.ssh/"
+
 # Now checkout the git repository with the cfengine configuration
-git clone git@github.com:XXXXX/XXXXXX.git
+sudo sh -c "git clone git@github.com:XXXXX/XXXXXX.git"
 ```
 
 ### Have the cfengine configuration updated periodically
