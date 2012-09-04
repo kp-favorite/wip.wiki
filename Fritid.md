@@ -1,5 +1,4 @@
 
-
 * [[Foto]]
 * [[Multimedia]]
 * [[Hem automation]]
@@ -8,7 +7,3 @@
 * [[Fiske]]
 
 
-# Siter
-
-* http://www.cocoontech.com/portal/
-* http://www.engadget.com/2011/05/10/google-announces-android-at-home-framework/
