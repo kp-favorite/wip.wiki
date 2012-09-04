@@ -186,15 +186,14 @@ apt-get install webmin
 * http://cfengine.com/manuals/st-schedule#Commands-promises
 
 
-Run command at random interval no longer than maximum 10 minutes:
+Run cf-agent at random interval no longer than maximum 10 minutes:
 
-´´´
+```
 body executor control
 {
-splaytime => "10"; # Minutes
+splaytime => "10";              # Minutes
 }
-´´´
-
+```
 
 
 
