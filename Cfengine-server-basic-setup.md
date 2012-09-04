@@ -183,6 +183,7 @@ apt-get install webmin
 
 ## pull git repository periodically
 
+* https://cfengine.com/manuals/cf3-Reference#Familiiarizing-yourself
 * http://cfengine.com/manuals/st-schedule#Commands-promises
 * http://cfengine.com/manuals/cf3-Reference#Function-splayclass
 
@@ -268,5 +269,4 @@ body executor control
 splaytime => "10";              # Minutes
 }
 ```
-
 
