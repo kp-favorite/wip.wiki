@@ -107,6 +107,12 @@ reports:
 # Need a keypair, only needs to be done once per user
 cf-key
 
+# Fix permissions
+chmod go-rwx promisis.cf 
+
+# Validate file
+cf-promises -f ~/promisis.cf 
+
 # Hello world!
 cf-agent -Kv -f promisis.cf
 ```
