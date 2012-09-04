@@ -117,7 +117,7 @@ sudo -s 'chmod a+r /etc/cfengine3/cfengine_stdlib.cf'
 cf-promises -f ~/promisis.cf 
 
 # Hello world!
-cf-agent -Kv -f promisis.cf
+cf-agent -Kv -f ~/promisis.cf
 ```
 
 ## Set timezone
