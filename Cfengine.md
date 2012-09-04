@@ -167,5 +167,19 @@ Types of hosts:
  * serverd - Keeps promisis in common and server
  * cf-report - print reports from the cfengine database, keeps promisis in common
 
-
 Now take a look at this: https://cfengine.com/manuals/cf3-solutions/
+
+
+# A first basic configuration
+
+## Set timezone
+
+The timezone for the server can be set with the command `dpkg-reconfigure tzdata`. It is also possible to set the timezone noninteractive.
+
+
+```
+sudo sh -c 'echo "Europe/Stockholm" > /etc/timezone'  
+sudo sh -c 'dpkg-reconfigure -f noninteractive tzdata'
+```
+
+
