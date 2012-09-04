@@ -107,6 +107,9 @@ reports:
 # Need a keypair, only needs to be done once per user
 cf-key
 
+# Need to copy binaries
+cp /var/cfengine/bin/cf-* ~/.cfagent/bin
+
 # Fix permissions
 chmod go-rwx promisis.cf 
 
