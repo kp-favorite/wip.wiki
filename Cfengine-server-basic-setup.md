@@ -181,4 +181,20 @@ apt-get install webmin
 ```
 
 
+## pull git repository periodically
+
+* http://cfengine.com/manuals/st-schedule#Commands-promises
+
+
+Run command at random interval no longer than maximum 10 minutes:
+
+´´´
+body executor control
+{
+splaytime => "10"; # Minutes
+}
+´´´
+
+
+
 
