@@ -49,7 +49,3 @@ Krav:
 * Kurs - http://www.trawlerschoolcharters.com/
 
 
-=== Rengöring ===
-
-* http://www.cleaningdigitalcameras.com/
-* http://www.photosol.com/store/pc/viewCategories.asp?idCategory=2
