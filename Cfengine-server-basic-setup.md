@@ -187,82 +187,34 @@ apt-get install webmin
 * http://cfengine.com/manuals/st-schedule#Commands-promises
 * http://cfengine.com/manuals/cf3-Reference#Function-splayclass
 
-Login to the server and:
+First git need to be setup. Login to the server and:
 ```
 cd && cd .ssh
 ssh-keygen -t rsa -C "your_email@youremail.com"
 # Add SSH key to github (or whatever git host you are using)
 ssh -T git@github.com
+
+# Now checkout the git repository with the cfengine configuration
+git clone git@github.com:XXXXX/XXXXXX.git
 ```
+
+### Have the cfengine configuration updated periodically
 
 ```
 body common control
-
 {
-bundlesequence  => { "example" };
+bundlesequence  => { "pull_cf_config" };
 }
 
-###########################################################
-
-bundle agent example
-
-{     
+bundle agent pull_cf_config
+{
 classes:
 
-  "my_result" expression => splayclass("$(sys.host)$(sys.ipv4)","daily");
-
-reports:
-
-  my_result::
-
-    "Load balanced class activated";
-
-}
-
-bundle agent testbundle
-
-{
-vars:
-
-  "size" int => "46k";
-  "rand" int => randomint("33","$(size)");
+  "my_result" expression => splayclass("$(sys.host)$(sys.ipv4)","hourly");
 
 commands:
 
-  "/bin/echo"
-     args => "Hello world - $(size)/$(rand)",
-     contain => standard,
-     classes => cdefine("followup","alert");
-
-  followup::
-
-     "/bin/ls"
-       contain => standard;
-
-reports:
-
-  alert::
-
-     "What happened?";
-
-}
-
-######################################################################
-
-body contain standard
-
-{
-exec_owner => "mark";
-useshell => "true";
-}
-
-######################################################################
-
-body classes cdefine(class,alert)
-
-{
-promise_repaired => { "$(class)" };
-repair_failed => { "$(alert)" };
+  "cd /etc/cfengine3 && /usr/bin/git"
 }
 ```
 
