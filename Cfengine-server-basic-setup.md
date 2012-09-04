@@ -95,7 +95,10 @@ body common control {
 
 bundle agent recipe {
 
- # Recipe promise here
+# Recipe promise here
+reports:
+  cfengine_3::
+      "Hello world!";
 }
 ```
 
