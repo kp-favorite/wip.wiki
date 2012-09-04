@@ -1,4 +1,4 @@
-[[Main_Page]] > [[Fritid]]
+[[Fritid]]
 
 # Siter
 
