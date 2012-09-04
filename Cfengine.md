@@ -18,6 +18,8 @@
 
 [[Cfengine installation]]
 
+[[Cfengine language intro]]
+
 [[Cfengine server basic setup]]
 
 
