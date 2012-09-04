@@ -187,6 +187,14 @@ apt-get install webmin
 * http://cfengine.com/manuals/st-schedule#Commands-promises
 * http://cfengine.com/manuals/cf3-Reference#Function-splayclass
 
+Login to the server and:
+```
+cd && cd .ssh
+ssh-keygen -t rsa -C "your_email@youremail.com"
+# Add SSH key to github (or whatever git host you are using)
+ssh -T git@github.com
+```
+
 ```
 body common control
 
@@ -269,4 +277,3 @@ body executor control
 splaytime => "10";              # Minutes
 }
 ```
-
