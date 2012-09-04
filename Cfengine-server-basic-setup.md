@@ -89,7 +89,7 @@ body common control {
     };
 
     inputs => {
-        "/etc/cfengine3/cfengine_stdlib.cf",
+        "cfengine_stdlib.cf",
     };
 }
 
@@ -115,6 +115,10 @@ chmod go-rwx promisis.cf
 
 # Make include file readble for everyone
 sudo -s 'chmod a+r /etc/cfengine3/cfengine_stdlib.cf'
+
+# Copy include file and make it mine
+sh -c 'cp /etc/cfengine3/cfengine_stdlib.cf .'
+sudo sh -c 'chown ubuntu cfengine_stdlib.cf'
 
 # Validate file
 cf-promises -f ~/promisis.cf 
