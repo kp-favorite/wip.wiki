@@ -102,6 +102,11 @@ reports:
 }
 ```
 
+
+```
+cf-agent -Kv -f promisis.cf
+```
+
 ## Set timezone
 
 The timezone for the server can be set with the command `dpkg-reconfigure tzdata`. It is also possible to set the timezone noninteractive.
