@@ -1,4 +1,4 @@
-[[wiki]] > [[Fritid]]
+https://github.com/colmsjo/wip/wiki > [[Fritid]]
 
 
 # Siter
