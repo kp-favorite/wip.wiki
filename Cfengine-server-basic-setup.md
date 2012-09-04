@@ -36,9 +36,9 @@ Put this into /etc/cfengine3/cf-serverd.cf
 body server control {
 # Do not use DNS
     skipverify => { ".*" };
-    allowconnects => { "192.168.0.15" };
+    allowconnects => { "*" };     # Should be a IP-adress or net, 192.168.0.15 etc.
     maxconnections => "5";
-    trustkeysfrom => { "192.168.0.15" };
+    trustkeysfrom => { "*" };     # Should be a IP-adress or net, 192.168.0.15 etc.
 
     cfruncommand =>
             "${sys.workdir}/bin/cf-agent";
@@ -62,17 +62,17 @@ bundle agent server {
 
 bundle server access_rules {
     access:
-        "/var/cf-masterfiles/"
-            admit => { "192.168.0.15" };
+        "/var/lib/cfengine3/masterfiles/"   # Needs to be changed according to distro
+            admit => { "*" };               # Should be a IP-adress or net, 192.168.0.15 etc.
 
         # All policy hosts to 'push'.
         "${sys.workdir}/bin/cf-agent"
-            admit => { "192.168.0.15" };
+            admit => { "*" };               # Should be a IP-adress or net, 192.168.0.15 etc.
 }
 
 body runagent control {
     hosts => {
-        "192.168.0.15"
+        "*"                               # Should be a IP-adress or net, 192.168.0.15 etc.
     };
 }
 
