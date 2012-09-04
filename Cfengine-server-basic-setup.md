@@ -184,7 +184,81 @@ apt-get install webmin
 ## pull git repository periodically
 
 * http://cfengine.com/manuals/st-schedule#Commands-promises
+* http://cfengine.com/manuals/cf3-Reference#Function-splayclass
 
+```
+body common control
+
+{
+bundlesequence  => { "example" };
+}
+
+###########################################################
+
+bundle agent example
+
+{     
+classes:
+
+  "my_result" expression => splayclass("$(sys.host)$(sys.ipv4)","daily");
+
+reports:
+
+  my_result::
+
+    "Load balanced class activated";
+
+}
+
+bundle agent testbundle
+
+{
+vars:
+
+  "size" int => "46k";
+  "rand" int => randomint("33","$(size)");
+
+commands:
+
+  "/bin/echo"
+     args => "Hello world - $(size)/$(rand)",
+     contain => standard,
+     classes => cdefine("followup","alert");
+
+  followup::
+
+     "/bin/ls"
+       contain => standard;
+
+reports:
+
+  alert::
+
+     "What happened?";
+
+}
+
+######################################################################
+
+body contain standard
+
+{
+exec_owner => "mark";
+useshell => "true";
+}
+
+######################################################################
+
+body classes cdefine(class,alert)
+
+{
+promise_repaired => { "$(class)" };
+repair_failed => { "$(alert)" };
+}
+```
+
+
+## Run cf-agent at random intervals
 
 Run cf-agent at random interval no longer than maximum 10 minutes:
 
@@ -194,6 +268,5 @@ body executor control
 splaytime => "10";              # Minutes
 }
 ```
-
 
 
