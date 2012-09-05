@@ -101,7 +101,7 @@ The commercial edition seams to be necessary for this to work:
 sudo cf-agent --verbose --bootstrap --policy-server 'IP-adress'
 </pre>
 
-## Schedule jobs to run every 5 minutes
+## Schedule jobs to run every 5 minutes - NOT NECESSARY SINCE EXECD IS RUNNING
 
 <pre>
 sudo crontab -e
