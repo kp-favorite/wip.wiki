@@ -37,6 +37,13 @@ sudo cf-agent -f /var/lib/cfengine3/inputs/hello.cf
 
 ## Start daemons
 
+I'm going to setup a minimalistic configuration with:
+
+ 1. cf-execd - scheduler, means that cron does not need to be scheduled. Keeps the promises made in common and monitor bundles, and is affected by common and monitor control bodies. cf-agent is executed which keeps the promises made in common and agent bundles, and is affected by common and agent control bodies.
+ 1. cf-monitord - keeps the promises made in common bundles, and is affected by common and executor control bodies
+
+I'm not running cf-serverd since I'm using git to distribute configuration files.
+
 Example files are shipped with the installation:
 
 ```
@@ -52,7 +59,7 @@ sudo nano /etc/cfengine3/site.cf
 sudo vi /etc/default/cfengine3
 ...
 RUN_CFMONITORD=1
-RUN_CFSERVERD=1
+RUN_CFSERVERD=0
 RUN_CFEXECD=1
 
 sudo /etc/init.d/cfengine3 start
@@ -100,4 +107,3 @@ sudo cf-agent --verbose --bootstrap --policy-server 'IP-adress'
 sudo crontab -e
 0,5,10,15,20,25,30,35,40,45,50,55 * * * * /usr/sbin/cf-execd -F <PATH>
 </pre>
-
