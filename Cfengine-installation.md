@@ -93,13 +93,6 @@ cf3> Outcome of version (not specified) (agent-0): Promises observed to be kept 
 Now it seams to work better. I have no clue with the exmample files we copied actually do though...
 
 
-## Setup policy server (also in the master/policy server)
-
-The commercial edition seams to be necessary for this to work:
-
-<pre>
-sudo cf-agent --verbose --bootstrap --policy-server 'IP-adress'
-</pre>
 
 ## Schedule jobs to run every 5 minutes - NOT NECESSARY SINCE EXECD IS RUNNING
 
