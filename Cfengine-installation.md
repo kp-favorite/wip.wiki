@@ -92,11 +92,3 @@ cf3> Outcome of version (not specified) (agent-0): Promises observed to be kept 
 
 Now it seams to work better. I have no clue with the exmample files we copied actually do though...
 
-
-
-## Schedule jobs to run every 5 minutes - NOT NECESSARY SINCE EXECD IS RUNNING
-
-<pre>
-sudo crontab -e
-0,5,10,15,20,25,30,35,40,45,50,55 * * * * /usr/sbin/cf-execd -F <PATH>
-</pre>
