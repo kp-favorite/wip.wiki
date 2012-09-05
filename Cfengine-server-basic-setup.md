@@ -2,85 +2,11 @@
 
 ## Initial setup
 
-Copied from: http://watson-wilson.ca/2011/05/cfengine-3-cookbook-begins.html
-
-Put this into /etc/cfengine3/promises.cf:
-
-```
-#######################
-# promises.cf
-#######################
-
-body common control {
-
-        bundlesequence => {
-            "server",
-        };
-
-
-    any::
-        inputs => {
-            "cfengine_stdlib.cf",
-            "cf-serverd.cf",
-        };
-}
-
-body agent control {
-# Do not rely on DNS
-    skipidentify => "true";
-}
-```
-
-Put this into /etc/cfengine3/cf-serverd.cf 
-```
-body server control {
-# Do not use DNS
-    skipverify => { ".*" };
-    allowconnects => { "*" };     # Should be a IP-adress or net, 192.168.0.15 etc.
-    maxconnections => "5";
-    trustkeysfrom => { "*" };     # Should be a IP-adress or net, 192.168.0.15 etc.
-
-    cfruncommand =>
-            "${sys.workdir}/bin/cf-agent";
-    allowusers => { "root" };
-
-}
-
-# ensure server is running.
-bundle agent server {
-    processes:
-
-        "cf-serverd"
-            restart_class => "start_cfserverd";
-
-    commands:
-
-        start_cfserverd::
-            "${sys.workdir}/bin/cf-serverd";
-}
-
-
-bundle server access_rules {
-    access:
-        "/var/lib/cfengine3/masterfiles/"   # Needs to be changed according to distro
-            admit => { "*" };               # Should be a IP-adress or net, 192.168.0.15 etc.
-
-        # All policy hosts to 'push'.
-        "${sys.workdir}/bin/cf-agent"
-            admit => { "*" };               # Should be a IP-adress or net, 192.168.0.15 etc.
-}
-
-body runagent control {
-    hosts => {
-        "*"                               # Should be a IP-adress or net, 192.168.0.15 etc.
-    };
-}
-
-```
+Copy the files in https://github.com/colmsjo/wip/tree/master/cfengine to /etc/cfengine3 to get started (for Ubuntu 12.04).
 
 ## Hello world
 
-Cfengine allows any user to execute. A bit of setup needs to be performed for each user though, see below.
+Cfengine allows any user to execute promises for validation purposes. A bit of setup needs to be performed for each user though, see below.
 
 Put his in /home/ubuntu/promises.cf
 ```
@@ -161,7 +87,7 @@ sudo sh -c 'echo "Europe/Stockholm" > /etc/timezone'
 sudo sh -c 'dpkg-reconfigure -f noninteractive tzdata'
 ```
 
-The code can be found here: https://github.com/colmsjo/wip/tree/master/cfengine
+The code can be found here: https://github.com/colmsjo/wip/blob/master/cfengine/timezone.cf
 
 
 ## Install webmin
