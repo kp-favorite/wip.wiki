@@ -80,6 +80,8 @@ body runagent control {
 
 ## Hello world
 
+Cfengine allows any user to execute. A bit of setup needs to be performed for each user though, see below.
+
 Put his in /home/ubuntu/promises.cf
 ```
 body common control {
@@ -154,11 +156,13 @@ cf3>  -> No lock purging scheduled
 
 The timezone for the server can be set with the command `dpkg-reconfigure tzdata`. It is also possible to set the timezone noninteractive.
 
-
 ```
 sudo sh -c 'echo "Europe/Stockholm" > /etc/timezone'  
 sudo sh -c 'dpkg-reconfigure -f noninteractive tzdata'
 ```
+
+The code can be found here: https://github.com/colmsjo/wip/tree/master/cfengine
+
 
 ## Install webmin
 
