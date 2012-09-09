@@ -39,6 +39,6 @@ X-GitHub-Media-Type: github.beta
 
 ```
 # Get the next page
-curl -i -X GET https://api.github.com/gists/public?page=2&per_page=2
+curl -i -X GET "https://api.github.com/gists/public?page=2&per_page=2"
 ```
 
