@@ -22,5 +22,23 @@ API for comments: http://developer.github.com/v3/gists/comments/
 curl -i -X GET https://api.github.com/gists/3684138/comments
 ```
 
+## Pagination
 
+Requests that return multiple items will be paginated to 30 items by default.
+
+
+```
+# Get the two first public Gists, see the response header for a link to the next page
+curl -i -X GET https://api.github.com/gists/public?per_page=2
+...
+Status: 200 OK
+Link: <https://api.github.com/gists/public?page=2&per_page=2>; rel="next", <https://api.github.com/gists/public?page=398043&per_page=2>; rel="last"
+X-GitHub-Media-Type: github.beta
+...
+```
+
+```
+# Get the next page
+curl -i -X GET https://api.github.com/gists/public?page=2&per_page=2
+```
 
