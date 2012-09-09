@@ -1,4 +1,3 @@
-
 ```
 # List public gists
 curl -i -X GET https://api.github.com/gists/public
@@ -12,6 +11,8 @@ curl -i -X GET https://api.github.com/gists/3684023
 # Get the rate limit, the limit is 5000 per hour. This is keyed off either your login, your OAuth token, or request IP
 curl -i -X GET https://api.github.com/rate_limit
 
-
-
 ```
+
+API for comments: http://developer.github.com/v3/gists/comments/
+
+
