@@ -13,6 +13,15 @@ curl -i -X GET https://api.github.com/rate_limit
 
 ```
 
+## Gist comments
+
 API for comments: http://developer.github.com/v3/gists/comments/
+
+```
+
+
+```
+
+
 
 
