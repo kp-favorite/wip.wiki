@@ -1,7 +1,5 @@
 _Work In Progress_ is a Blog written by Jonas Colmsjö. It is actually my public playground with misc. notes and things I'm working on. Feel free to poke around...
 
-2012-09-11: [[Setup GnuPG]] - GNU OpenPGP implementation
-
 2012-09-09: [[HTML UI]] - modern HTML basen UI:s for desktops, tablets and mobiles
 
 2012-09-09: Play around with the [[Github API]]
