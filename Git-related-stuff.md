@@ -118,3 +118,11 @@ git commit -a
 ## Submodules
 
 * http://git-scm.com/book/en/Git-Tools-Submodules
+
+
+# Setup a server
+
+It is relatively simple to setup a server (with advanced user management):
+
+ * http://tumblr.intranation.com/post/766290565/how-set-up-your-own-private-git-server-linux
+
