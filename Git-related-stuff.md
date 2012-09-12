@@ -24,6 +24,13 @@ sudo git push
 sudo git pull
 ```
 
+## Note on bitbucket
+
+This seams to be a good idea with bitbucket repositories:
+```
+git config branch.master.remote origin && git config branch.master.merge refs/heads/master
+```
+
 # Level two
 
 ## Create a new repository on the command line
