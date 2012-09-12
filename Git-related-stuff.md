@@ -24,9 +24,14 @@ sudo git push
 sudo git pull
 ```
 
-## Note on bitbucket
+## Note on new repositories
 
-This seams to be a good idea with bitbucket repositories:
+Might need to create a branch (master):
+```
+git push origin master
+```
+
+Also setup default origin and branch for merge:
 ```
 git config branch.master.remote origin && git config branch.master.merge refs/heads/master
 ```
