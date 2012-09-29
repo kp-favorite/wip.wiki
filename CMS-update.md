@@ -16,3 +16,12 @@ CMS
 
 * HTML5 - http://html5cms.net/
 * http://www.silverstripe.org/
+
+Databases
+
+Distributed / sharding / partitioning etc.
+
+* http://xeround.com/blog/2011/11/mysql-sharding-vs-mysql-partitioning
+
+
+
