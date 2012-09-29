@@ -1,0 +1,13 @@
+REST API:s
+
+* http://saaspose.com/pricing
+
+CMS
+
+* Joomla 3 has Bootstrap support!
+
+* Joomla vs. Typo3 - http://www.aoemedia.com/typo3-cms/typo3-vs-joomla.html
+
+
+* HTML5 - http://html5cms.net/
+* http://www.silverstripe.org/
