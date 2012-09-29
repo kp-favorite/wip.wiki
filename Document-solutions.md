@@ -5,3 +5,4 @@ REST API:s
 CMS
 
 * HTML5 - http://html5cms.net/
+* http://www.silverstripe.org/
