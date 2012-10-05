@@ -6,4 +6,5 @@ Alternatives:
 
 
 Links:
+ * http://agilescout.com/best-agile-scrum-tools/
  * Open source - http://www.agile-tools.net/
