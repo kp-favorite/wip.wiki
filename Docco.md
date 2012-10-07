@@ -26,6 +26,9 @@ Having upgraded nodejs (and npm), I did this instead:
 # Python needs to be installed
 sudo easy_install Pygments
 
+# Make sure that coffee is installed
+npm install coffee-script
+
 # install docco
 npm install docco
 ```
