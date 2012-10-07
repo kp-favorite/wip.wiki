@@ -21,7 +21,7 @@ sudo npm install docco -g
 
 ## Alternative
 
-Havaing upgraded nodejs (and npm), I did this instead:
+Having upgraded nodejs (and npm), I did this instead:
 ```
 # Python needs to be installed
 sudo easy_install Pygments
