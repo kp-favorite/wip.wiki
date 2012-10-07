@@ -14,7 +14,7 @@ rm -rf ~/node_modules
 sudo chown -R $USER /usr/local
 ```
 
-The I installed with brew
+Then I installed nodejs with brew
 ```
 brew install nodejs
 
@@ -32,5 +32,11 @@ chmod +x install.sh
 npm has global and local modules. I decided to only use global (to avoid the confusion not remebering where things were installed)
 ```
 npm config ls -l
-
+npm config set global true
 ```
+
+Try to do an update, make sure there are no erros
+```
+npm update
+```
+
