@@ -3,7 +3,7 @@ Links:
  * http://jashkenas.github.com/docco/
  * https://github.com/mojombo/jekyll/wiki/Install
 
-For OSX
+## For OSX
 
 ```text
 # Install pygments
@@ -16,4 +16,16 @@ pip install pygments
 
 # Node needs to be installed
 sudo npm install docco -g
+```
+
+
+## Alternative
+
+Havaing upgraded nodejs (and npm), I did this instead:
+```
+# Python needs to be installed
+sudo easy_install Pygments
+
+# install docco
+npm install docco
 ```
