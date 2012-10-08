@@ -1,5 +1,7 @@
 _Work In Progress_ is a Blog written by Jonas Colmsjö. It is actually my public playground with misc. notes and things I'm working on. Feel free to poke around...
 
+2012-10-08: [[Web and mobile icons]] 
+
 2012-10-07: [[Setup node.js on OSX]]
 
 2012-10-05: [[Agile PM Tools]]
