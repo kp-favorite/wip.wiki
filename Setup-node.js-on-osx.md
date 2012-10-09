@@ -40,3 +40,9 @@ Try to do an update, make sure there are no erros
 npm update
 ```
 
+Set NODE_PATH so that require finds the installed modules:
+```
+cd && nano .bash_profile
+export NODE_PATH=/usr/local/lib/node_modules:~/node_modules:.
+```
+
