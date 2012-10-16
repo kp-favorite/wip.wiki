@@ -37,3 +37,12 @@ Cat the contents of the file:
 git cat-file -p d670460b4b4aece5915caf5c68d12f560a9fe3e4
 test content
 ```
+
+Store content i a ordinary file:
+```
+echo 'version 1' > test.txt
+git hash-object -w test.txt 
+83baae61804e65cc73a7201a7252750c76066a30
+```
+
+
