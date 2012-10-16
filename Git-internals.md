@@ -45,4 +45,9 @@ git hash-object -w test.txt
 83baae61804e65cc73a7201a7252750c76066a30
 ```
 
-
+Update with new version:
+```
+echo 'version 2' > test.txt
+git hash-object -w test.txt 
+1f7a7a472abf3dd9643fd615f6da379c4acb3e3a
+```
