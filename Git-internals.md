@@ -67,4 +67,11 @@ cat test.txt
 version 1
 ```
 
+Go back to new version:
+```
+git cat-file -p 1f7a7a472abf3dd9643fd615f6da379c4acb3e3a > test.txt 
+cat test.txt 
+version 2
+```
+
 
