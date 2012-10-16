@@ -32,5 +32,7 @@ find .git/objects -type f
 .git/objects/d6/70460b4b4aece5915caf5c68d12f560a9fe3e4
 ```
 
-
-
+Cat the contents of the file:
+```
+git cat-file -p d670460b4b4aece5915caf5c68d12f560a9fe3e4
+```
