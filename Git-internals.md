@@ -7,7 +7,7 @@ cd git-test
 git init
 Initialized empty Git repository in /tmp/test/.git/
 
-# List all files
+# List all files and folders etc.
 find .git/objects
 .git/objects
 .git/objects/info
