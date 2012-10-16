@@ -22,4 +22,9 @@ find .git/objects -type f
 Store some content:
 ```
 echo 'test content' | git hash-object -w --stdin
+d670460b4b4aece5915caf5c68d12f560a9fe3e4
 ```
+
+Git returns the key for the object created.
+
+
