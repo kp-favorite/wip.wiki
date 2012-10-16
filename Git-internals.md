@@ -74,4 +74,11 @@ cat test.txt
 version 2
 ```
 
+Show the object type using the hash:
+```
+git cat-file -t 1f7a7a472abf3dd9643fd615f6da379c4acb3e3a
+blob
+```
+
+
 
