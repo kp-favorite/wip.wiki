@@ -1,5 +1,7 @@
 Some notes taken when reading: http://git-scm.com/book/en/Git-Internals
 
+Git is a simple key-value data store.
+
 Create empty git repo:
 ```
 mkdir git-test
@@ -17,3 +19,7 @@ find .git/objects
 find .git/objects -type f
 ```
 
+Store some content:
+```
+echo 'test content' | git hash-object -w --stdin
+```
