@@ -86,7 +86,7 @@ git add *
 git commit -a -m "initial commit"
 
 git cat-file -p master^{tree}
+100644 blob 1f7a7a472abf3dd9643fd615f6da379c4acb3e3a	test.txt
 ```
-
 
 
