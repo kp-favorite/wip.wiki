@@ -72,4 +72,11 @@ git add *
 git commit -a -m "Initial commit"
 ```
 
+Create the app:
+```
+# create app
+heroku create
 
+# push to heroku
+git push heroku master
+``
