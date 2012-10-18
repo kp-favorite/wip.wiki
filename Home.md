@@ -1,5 +1,7 @@
 _Work In Progress_ is a Blog written by Jonas Colmsjö. It is actually my public playground with misc. notes and things I'm working on. Feel free to poke around...
 
+2012-10-18: [[NodeJS on Heroku]]
+
 2012-10-16: [[Git internals]]
 
 2012-10-14: [[Phing]] - build tool based on ant for PHP
