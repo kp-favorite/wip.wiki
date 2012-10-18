@@ -63,3 +63,13 @@ curl -j localhost:5000
 ```
 
 
+Create a git repo:
+```
+# cd back to the source
+cd ~/.../heroku-test1/
+git init
+git add *
+git commit -a -m "Initial commit"
+```
+
+
