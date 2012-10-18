@@ -1,0 +1,53 @@
+
+1. Register for an account on heroku.com
+1. Install heroku toolbelt - https://toolbelt.heroku.com/
+1. Login running `heroku login` - your SSH key will be uploaded
+1. Develop a first app
+
+Save this as web.js:
+```
+var express = require('express');
+
+var app = express.createServer(express.logger());
+
+app.get('/', function(request, response) {
+  response.send('Hello World!');
+});
+
+var port = process.env.PORT || 5000;
+app.listen(port, function() {
+  console.log("Listening on " + port);
+});
+```
+
+
+Save this as package.json:
+```
+{
+  "name": "heroku-node-example",
+  "version": "0.0.1",
+  "dependencies": {
+    "express": "2.5.x"
+  },
+  "engines": {
+    "node": "0.8.x",
+    "npm": "1.1.x"
+  }
+}
+``
+
+Install the application locally (I always install globally)
+```
+# Run in same folder as web.js and package.json are in
+npm install -g
+```
+
+Checke that the install is ok:
+```
+npm ls 
+
+# for more details
+npm ll
+```
+
+
