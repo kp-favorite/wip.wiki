@@ -76,6 +76,9 @@ Create the app:
 ```
 # create app
 heroku create
+Creating agile-oasis-4317... done, stack is cedar
+http://agile-oasis-4317.herokuapp.com/ | git@heroku.com:agile-oasis-4317.git
+Git remote heroku added
 
 # push to heroku
 git push heroku master
