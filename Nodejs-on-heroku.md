@@ -98,3 +98,10 @@ Test the app, I got this URL, see above:
 
  * http://agile-oasis-4317.herokuapp.com/
 
+The app can also be run like this:
+```
+heroku open
+```
+
+
+
