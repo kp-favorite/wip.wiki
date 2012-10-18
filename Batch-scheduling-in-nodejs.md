@@ -63,6 +63,11 @@ scriptjs           Asyncronous JavaScript loader and dependency manager         
 synct              simple test framework for syncronous tests                    =dominictarr          2011-08-09 09:02
 tits               TITS is a recursive acronym for "TITS is Templating System"   =eprev                2012-10-12 11:00  template
 tock               Distributed cron-style job system that has many features missing from cron =rfink   2012-04-20 15:03
-
-
 ```
+
+
+Some notes:
+ * node-cron seams to be fairly established (https://github.com/ncb000gt/node-cron)
+
+
+
