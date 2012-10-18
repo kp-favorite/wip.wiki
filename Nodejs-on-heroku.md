@@ -122,4 +122,15 @@ Connect to remote heroku node from terminal (in order to experiment):
 heroku run node
 ```
 
+# Add ons
+
+There is a large number of addons
+
+One example:
+
+ * https://addons.heroku.com/scheduler
+
+
+
+
 
