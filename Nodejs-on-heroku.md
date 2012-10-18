@@ -82,4 +82,8 @@ Git remote heroku added
 
 # push to heroku
 git push heroku master
-``
+...
+http://agile-oasis-4317.herokuapp.com deployed to Heroku
+```
+
+
