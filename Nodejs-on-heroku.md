@@ -62,6 +62,7 @@ Test that it is working in a separate terminal:
 curl -j localhost:5000
 ```
 
+# Upload to heroku
 
 Create a git repo:
 ```
@@ -94,6 +95,8 @@ heroku ps:scale web=1
 heroku ps
 ```
 
+# Test
+
 Test the app, I got this URL, see above:
 
  * http://agile-oasis-4317.herokuapp.com/
@@ -103,5 +106,20 @@ The app can also be run like this:
 heroku open
 ```
 
+# Logs and finetuning
+
+```
+heroku logs
+```
+
+Set envionment vairables:
+```
+heroku config:add NODE_ENV=production
+```
+
+Connect to remote heroku node from terminal (in order to experiment):
+```
+heroku run node
+```
 
 
