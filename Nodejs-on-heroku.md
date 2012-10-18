@@ -86,4 +86,9 @@ git push heroku master
 http://agile-oasis-4317.herokuapp.com deployed to Heroku
 ```
 
+Check that everything is ok:
+```
+heroku ps:scale web=1
 
+heroku ps
+```
