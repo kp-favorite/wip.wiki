@@ -64,6 +64,11 @@ curl -j localhost:5000
 
 # Upload to heroku
 
+Create Procfile containing this:
+```
+web: node web.js
+```
+
 Create a git repo:
 ```
 # cd back to the source
@@ -129,7 +134,6 @@ There is a large number of addons
 One example:
 
  * https://addons.heroku.com/scheduler
-
 
 
 
