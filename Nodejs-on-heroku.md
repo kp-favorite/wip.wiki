@@ -51,6 +51,8 @@ npm ll
 
 Install using foreman:
 ```
+# I need to cd to the installation path (since it is installed globally)
+cd /usr/local/lib/node_modules/heroku-node-example/
+
 foreman start
 ```
-
