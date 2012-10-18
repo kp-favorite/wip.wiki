@@ -1,4 +1,3 @@
-
 1. Register for an account on heroku.com
 1. Install heroku toolbelt - https://toolbelt.heroku.com/
 1. Login running `heroku login` - your SSH key will be uploaded
@@ -34,7 +33,7 @@ Save this as package.json:
     "npm": "1.1.x"
   }
 }
-``
+```
 
 Install the application locally (I always install globally)
 ```
@@ -42,7 +41,7 @@ Install the application locally (I always install globally)
 npm install -g
 ```
 
-Checke that the install is ok:
+Check that the install is ok:
 ```
 npm ls 
 
@@ -50,4 +49,8 @@ npm ls
 npm ll
 ```
 
+Install using foreman:
+```
+foreman start
+```
 
