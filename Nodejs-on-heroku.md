@@ -56,3 +56,10 @@ cd /usr/local/lib/node_modules/heroku-node-example/
 
 foreman start
 ```
+
+Test that it is working in a separate terminal:
+```
+curl -j localhost:5000
+```
+
+
