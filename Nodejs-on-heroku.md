@@ -93,3 +93,8 @@ heroku ps:scale web=1
 # Check that everything is ok:
 heroku ps
 ```
+
+Test the app, I got this URL, see above:
+
+ * http://agile-oasis-4317.herokuapp.com/
+
