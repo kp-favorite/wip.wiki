@@ -5,7 +5,20 @@ Requirements:
 1. GUI is not vital, can make changes in config/code that is pushed using git etc. 
 
 
+# Online servies
+
+There are probably some, found this in a quick search:
+
+* http://www.onlinecronservices.com/
+* http://www.webbasedcron.com/
+* http://www.mywebcron.com/
+* https://www.setcronjob.com/
+
+Feels old school...
+
 # NodeJS
+
+Greater flexibility will be achieved with NodeJS.
 
 Search for cron with npm:
 ```
