@@ -7,9 +7,12 @@ Some alternatives:
 * https://loggly.com
  * PHP SDK - https://github.com/loggly/loggly-php
 * https://papertrailapp.com/
+ * Seams more established than loggly
 * https://www.splunkstorm.com/
  * Cheaper than loggly
  * REST not supported yet, 'Coming soon...'
+* http://www.sumologic.com/
+
 
 Requires server:
 * http://logstash.net/
