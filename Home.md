@@ -1,6 +1,6 @@
 _Work In Progress_ is a Blog written by Jonas Colmsjö. It is actually my public playground with misc. notes and things I'm working on. Feel free to poke around...
 
-2012-10-22: [[Logging servies]] - save and analyze logs, centralized instead of spread out on different servers
+2012-10-22: [[Logging services]] - save and analyze logs, centralized instead of spread out on different servers
 
 2012-10-22: [[John Resig articles]] - creator of jQuery, always worth to read
 
