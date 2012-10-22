@@ -9,4 +9,6 @@ Alternatives:
 * pure - http://beebole.com/pure/documentation/get-started/
 * https://github.com/BorisMoore/jsviews
 * dust.js - used by LinkedIn - http://akdubya.github.com/dustjs/
-* data binding - 
+* data binding
+ * http://rivetsjs.com/
+ * http://knockoutjs.com/
