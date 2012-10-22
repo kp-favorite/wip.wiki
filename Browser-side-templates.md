@@ -7,3 +7,5 @@ Articles:
 Alternatives:
 * http://ajax-pages.sourceforge.net/doc/5_min_tutorial.html
 * pure - http://beebole.com/pure/documentation/get-started/
+* https://github.com/BorisMoore/jsviews
+* dust.js - used by LinkedIn
