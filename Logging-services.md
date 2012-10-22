@@ -1,3 +1,6 @@
+Articles:
+ * http://www.dark.ca/2011/11/17/send-your-logs-to-the-cloud-loggly-vs-papertrail/
+
 Some alternatives:
 
 * loggly.com
