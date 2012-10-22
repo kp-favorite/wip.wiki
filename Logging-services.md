@@ -8,6 +8,8 @@ Some alternatives:
  * PHP SDK - https://github.com/loggly/loggly-php
 * https://papertrailapp.com/
  * Seams more established than loggly
+ * Seams to be necessary to use the syslog protocol for logging
+ * REST API only for queries??
 * https://www.splunkstorm.com/
  * Cheaper than loggly
  * REST not supported yet, 'Coming soon...'
