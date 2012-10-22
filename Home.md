@@ -1,6 +1,8 @@
 _Work In Progress_ is a Blog written by Jonas Colmsjö. It is actually my public playground with misc. notes and things I'm working on. Feel free to poke around...
 
-2012-10-18: [[Browser side templates]]
+2012-10-22: [[NoSQL DBs]]
+
+2012-10-21: [[Browser side templates]]
 
 2012-10-18: [[Batch scheduling in NodeJS]]
 
