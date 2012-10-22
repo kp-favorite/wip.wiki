@@ -10,5 +10,5 @@ Alternatives:
 * https://github.com/BorisMoore/jsviews
 * dust.js - used by LinkedIn - http://akdubya.github.com/dustjs/
 * data binding
- * http://rivetsjs.com/
+ * http://rivetsjs.com/ - publish/subscribe model
  * http://knockoutjs.com/
