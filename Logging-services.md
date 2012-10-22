@@ -12,7 +12,7 @@ Some alternatives:
  * Cheaper than loggly
  * REST not supported yet, 'Coming soon...'
 * http://www.sumologic.com/
-
+ * expensive - starts at $300/month
 
 Requires server:
 * http://logstash.net/
