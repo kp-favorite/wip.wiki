@@ -1,5 +1,6 @@
 Articles:
  * http://www.dark.ca/2011/11/17/send-your-logs-to-the-cloud-loggly-vs-papertrail/
+ * http://www.dexterlegaspi.com/journal/?p=214
 
 Some alternatives:
 
@@ -9,3 +10,5 @@ Some alternatives:
  * Requires server to install in
 * https://papertrailapp.com/
 * https://www.splunkstorm.com/
+ * Cheaper than loggly
+ * REST not supported yet, 'Coming soon...'
