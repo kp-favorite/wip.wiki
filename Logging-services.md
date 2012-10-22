@@ -6,9 +6,11 @@ Some alternatives:
 
 * https://loggly.com
  * PHP SDK - https://github.com/loggly/loggly-php
-* http://logstash.net/
- * Requires server to install in
 * https://papertrailapp.com/
 * https://www.splunkstorm.com/
  * Cheaper than loggly
  * REST not supported yet, 'Coming soon...'
+
+Requires server:
+* http://logstash.net/
+* ...
