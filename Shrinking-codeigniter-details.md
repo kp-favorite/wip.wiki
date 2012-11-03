@@ -63,5 +63,10 @@ Remove some classes:
  * Let's keep Benchmark on row 115. Copy the file system/core/Benchmark.php into your system/core folder
  * Comment out Hooks on row 124
  * Comment out row 131
- * Keep Config on row 138. Copy the file system/core/Config into your system/core folder
-
+ * Keep Config on row 138. Copy the file system/core/Config.php into your system/core folder
+ * Comment out Utf8 on row 158
+ * Keep Router on row 182. Copy the file system/core/Router.php into your system/core folder
+ * Keep Output on row 186. Copy the file system/core/Output.oho into your system/core folder
+ * Comment out Security on row 206
+ * Comment out Input on row 213
+ * Comment out Lang on row 220
