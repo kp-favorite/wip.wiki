@@ -57,3 +57,11 @@ system/core/Common.php:330:		$_error =& load_class('Exceptions', 'core');
 system/core/Common.php:358:		$_log =& load_class('Log');
 system/core/Common.php:481:		$_error =& load_class('Exceptions', 'core');
 ```
+
+Remove some classes:
+
+ * Let's keep Benchmark on row 115. Copy the file system/core/Benchmark.php into your system/core folder
+ * Comment out Hooks on row 124
+ * Comment out row 131
+ * Keep Config on row 138. Copy the file system/core/Config into your system/core folder
+
