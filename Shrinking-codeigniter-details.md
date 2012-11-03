@@ -1,8 +1,5 @@
 STATUS: This is still work in progress
 
-Lightweight PHP
-===============
-
 The code for this article can be found here: https://github.com/colmsjo/wip/tree/master/Shrinking_CodeIgniter
 
 I like to understand the detais in what's going on when developing new stuff. PHP is excellent in itself but some framework is handy in most cases. All frameworks have a learning curve though and I havent't found any good alternative where you just do a simple include (like in the old good C coding days). When for instance using Yii and CodeIgniter you are assumed to put your code in in some directory inheriting some class and you don't have control of how this code actualluy get's executed.
@@ -34,5 +31,5 @@ You'll get an error complaining about the paths.
 Next steps. You can try to run index.php after each step to see what's going on:
 
  * Change $application_folder to '.' in index.php 
- * crate the folder config and copy the file application/config/constants.php into it
-
+ * create the folder config and copy the file application/config/constants.php into it
+ * copy the file application/config/config.php into the folder config
