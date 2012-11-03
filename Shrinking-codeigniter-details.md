@@ -33,7 +33,7 @@ Next steps. You can try to run index.php after each step to see what's going on:
  * Change $application_folder to '.' in index.php 
  * create the folder config and copy the file application/config/constants.php into it
  * copy the file application/config/config.php into the folder config
-
+ * Copy the folder application/errors with contents to ./errors
 
 CodeIgniter loads a bunch of classes using the function load_class defined in system/core/Common.php
 
