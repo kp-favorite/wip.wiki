@@ -33,3 +33,27 @@ Next steps. You can try to run index.php after each step to see what's going on:
  * Change $application_folder to '.' in index.php 
  * create the folder config and copy the file application/config/constants.php into it
  * copy the file application/config/config.php into the folder config
+
+
+CodeIgniter loads a bunch of classes using the function load_class defined in system/core/Common.php
+
+```
+$ grep -nr load_class *
+system/core/CodeIgniter.php:115:	$BM =& load_class('Benchmark', 'core');
+system/core/CodeIgniter.php:124:	$EXT =& load_class('Hooks', 'core');
+system/core/CodeIgniter.php:138:	$CFG =& load_class('Config', 'core');
+system/core/CodeIgniter.php:158:	$UNI =& load_class('Utf8', 'core');
+system/core/CodeIgniter.php:165:	$URI =& load_class('URI', 'core');
+system/core/CodeIgniter.php:172:	$RTR =& load_class('Router', 'core');
+system/core/CodeIgniter.php:186:	$OUT =& load_class('Output', 'core');
+system/core/CodeIgniter.php:206:	$SEC =& load_class('Security', 'core');
+system/core/CodeIgniter.php:213:	$IN	=& load_class('Input', 'core');
+system/core/CodeIgniter.php:220:	$LANG =& load_class('Lang', 'core');
+system/core/Common.php:121:if ( ! function_exists('load_class'))
+system/core/Common.php:123:	function &load_class($class, $directory = 'libraries', $prefix = 'CI_')
+system/core/Common.php:183:* called by the load_class() function above
+system/core/Common.php:308:		$_error =& load_class('Exceptions', 'core');
+system/core/Common.php:330:		$_error =& load_class('Exceptions', 'core');
+system/core/Common.php:358:		$_log =& load_class('Log');
+system/core/Common.php:481:		$_error =& load_class('Exceptions', 'core');
+```
