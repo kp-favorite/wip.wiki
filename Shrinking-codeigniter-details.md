@@ -71,3 +71,13 @@ Remove some classes:
  * Comment out Security on row 206
  * Comment out Input on row 213
  * Comment out Lang on row 220
+
+
+Try to run index.php again. You should now get some valid HTML output with a error saying the default route haven't been configured.
+```
+php index.php
+		<p>Unable to determine what should be displayed. A default route has not been specified in the routing file.</p>	</div>
+...
+```
+
+
