@@ -1,7 +1,7 @@
+STATUS: This is still work in progress
+
 Lightweight PHP
 ===============
-
-STATUS: This is still work in progress
 
 The code for this article can be found here: https://github.com/colmsjo/wip/tree/master/Shrinking_CodeIgniter
 
@@ -23,3 +23,16 @@ Steps for example 1 (See the result in the directory example1):
 * Open core/Common.php and have a look. On line 349 is the function log_message defined. CI_Log in libraries/Log.php is loaded using the function load_class. Let's take this file as well, it will probably come in hande sooner or later.
 * Create the directory libraries in system, e.g. example1/system/libraries. Copy Log.php into this new directory.
 * There is the file Unit_test.php in libraries. We need a good unit testing tool so let's take this file also.
+
+Try to run index.php from command line:
+```
+php index.php
+```
+
+You'll get an error complaining about the paths.
+
+Next steps. You can try to run index.php after each step to see what's going on:
+
+ * Change $application_folder to '.' in index.php 
+ * crate the folder config and copy the file application/config/constants.php into it
+
