@@ -65,6 +65,7 @@ Remove some classes:
  * Comment out row 131
  * Keep Config on row 138. Copy the file system/core/Config.php into your system/core folder
  * Comment out Utf8 on row 158
+ * Keep URI on row 165. Copy the file system/core/Uri.php into your system/core folder
  * Keep Router on row 182. Copy the file system/core/Router.php into your system/core folder
  * Keep Output on row 186. Copy the file system/core/Output.oho into your system/core folder
  * Comment out Security on row 206
