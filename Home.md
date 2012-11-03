@@ -56,12 +56,15 @@ _Work In Progress_ is a Blog written by Jonas Colmsjö. It is actually my public
 
 2012-08-10: [[Shrinking CodeIgniter]]
 
-[[Hosted Issue Tracking]] - Short survey of hosted issue tracking solutions
+2012-08-10: [[Setup AWS Elastic Beanstalk]] - Getting AWS Beanstalk setup with Git and deploy a PHP application
 
-[[Amazon-web-services-development]] - Use git to deploy to EBT
+2012-08-10: [[Customized Elastic Beanstalk]]
 
-[[Git related stuff]] - Getting started with git and GitHub
+2012-08-10: [[AWS ELB]]
 
-[[Customized Elastic Beanstalk]]
+2012-08-10: [[Hosted Issue Tracking]] - Short survey of hosted issue tracking solutions
 
-[[AWS ELB]]
+2012-08-10: [[Amazon-web-services-development]] - Use git to deploy to EBT
+
+2012-08-10: [[Git related stuff]] - Getting started with git and GitHub
+
