@@ -80,4 +80,7 @@ php index.php
 ...
 ```
 
+Now we have a basic framework that can be used as the starting point for new applications. Additional components of CodeIgniter can be added when needed.
+
+
 
