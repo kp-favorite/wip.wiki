@@ -34,6 +34,7 @@ npm has global and local modules. I decided to only use global (to avoid the con
 npm config ls -l
 npm config set global true
 ```
+NOTE: I've learned that this isn't such a good idea when developing node applications of your own...
 
 Try to do an update, make sure there are no erros
 ```
