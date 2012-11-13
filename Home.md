@@ -1,5 +1,7 @@
 _Work In Progress_ is a Blog written by Jonas Colmsjö. It is actually my public playground with misc. notes and things I'm working on. Feel free to poke around...
 
+2012-11-13: [[Hosted Helpdesk]]
+
 2012-10-24: [[Send mail with AWS SES]]
 
 2012-10-22: [[Logging services]] - save and analyze logs, centralized instead of spread out on different servers
