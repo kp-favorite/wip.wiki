@@ -25,6 +25,7 @@ Frameworks:
 Articles:
  * http://www.netmagazine.com/opinions/responsive-design-or-native-app
  * http://designshack.net/articles/css/which-is-right-for-me-22-responsive-css-frameworks-and-boilerplates-explained/
+ * Responsive vs. Adaptive - http://uxdesign.smashingmagazine.com/2012/11/08/ux-design-qa-with-christian-holst/
 
 # Grid systems
 
@@ -45,7 +46,6 @@ Articles:
 # Quick reference guides
 
  * CSS selectors - http://www.w3schools.com/cssref/css_selectors.asp
-
 
 
 
