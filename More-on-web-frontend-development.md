@@ -1,9 +1,10 @@
 # Mangae different browsers
 
 Some frameworks:
- * http://necolas.github.com/normalize.css/
+ * Make browsers consistent (used by Twitter) -  http://necolas.github.com/normalize.css/
  * Some CSS reset frameworks - http://www.cssreset.com/
  * Develop HTML5 applications that works on all (or at least many) browsers - http://modernizr.com/
+
 
 # Some articles:
 
