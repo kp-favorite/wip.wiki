@@ -1,6 +1,6 @@
 More on browser inconsistencies and responsive design...
 
-# Mangae different browsers
+# Manage different browsers
 
 Some frameworks:
  * Make browsers consistent (used by Twitter) -  http://necolas.github.com/normalize.css/
