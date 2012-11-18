@@ -10,6 +10,12 @@ Some frameworks:
 
 Web sites that works both on mobile and dekstop browsers.
 
+Frameworks:
+ * http://stuffandnonsense.co.uk/projects/320andup/
+ * http://twitter.github.com/bootstrap/
+
+
+Articles:
  * http://www.netmagazine.com/opinions/responsive-design-or-native-app
 
 
