@@ -6,7 +6,14 @@ Some frameworks:
  * Develop HTML5 applications that works on all (or at least many) browsers - http://modernizr.com/
 
 
-# Some articles:
+# Responsive design
+
+Web sites that works both on mobile and dekstop browsers.
+
+ * http://www.netmagazine.com/opinions/responsive-design-or-native-app
+
+
+# Some articles
 
  * History API - http://net.tutsplus.com/tutorials/html-css-techniques/a-first-look-at-the-history-api/
  * Twitter moving back to server side code for better performance - http://www.webmonkey.com/2012/05/twitter-declares-everything-old-new-again/
