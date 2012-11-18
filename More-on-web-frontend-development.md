@@ -25,7 +25,7 @@ Articles:
  * http://www.netmagazine.com/opinions/responsive-design-or-native-app
  * http://designshack.net/articles/css/which-is-right-for-me-22-responsive-css-frameworks-and-boilerplates-explained/
 
-# Some articles
+# Misc articles
 
  * History API - http://net.tutsplus.com/tutorials/html-css-techniques/a-first-look-at-the-history-api/
  * Twitter moving back to server side code for better performance - http://www.webmonkey.com/2012/05/twitter-declares-everything-old-new-again/
