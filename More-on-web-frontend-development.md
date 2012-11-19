@@ -43,8 +43,17 @@ Articles:
  * Twitter moving back to server side code for better performance - http://www.webmonkey.com/2012/05/twitter-declares-everything-old-new-again/
  * Clear floating objects - http://sonspring.com/journal/clearing-floats
 
+
 # Quick reference guides
 
  * CSS selectors - http://www.w3schools.com/cssref/css_selectors.asp
 
+
+# Nice tools
+
+ * http://grids.heroku.com/
+ * http://cssbeautify.com/
+ * http://jsbeautifier.org/
+
+ 
 
