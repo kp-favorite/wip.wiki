@@ -2,9 +2,13 @@ Alternatives:
  * Wheat - takes markdown files from git, by Tim Caswell - https://github.com/creationix/wheat
  * Scotch - similar to Jekyll but without build, Redis caching, uses Geddy, not stable according to author - https://github.com/techwraith/scotch
  * Blacksmith - by Nodejitsu - http://blog.nodejitsu.com/introducing-blacksmith
+  * Was unable to make this work. Rendering the unit tests gave empty results (I created an issue)
  * Calipso - seams to have high ambitions, not sure how mature it is yet
  * GeddyJS - http://geddyjs.org/faq
  * Basic blog - https://github.com/hij1nx/blog
+  * Works fine (after changing to a free port)
+
+Scotch and Blacksmith generates static HTML
 
 Geddy and Calipso are ranked high by Nodecloud (based on web site traffic).
 
