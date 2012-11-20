@@ -10,6 +10,7 @@ Alternatives:
   * Was unable to make this work. Rendering the unit tests gave empty results (I created an issue)
  * Calipso - seams to have high ambitions, not sure how mature it is yet
  * GeddyJS - http://geddyjs.org/faq
+  * More framework than a CMS
  * Basic blog - https://github.com/hij1nx/blog
   * Works fine (after changing to a free port)
 
