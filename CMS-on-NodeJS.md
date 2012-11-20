@@ -1,6 +1,7 @@
 Alternatives:
  * Wheat - takes markdown files from git, by Tim Caswell - https://github.com/creationix/wheat
   * Used by howtonode.org
+  * Works fine (after changing the port to a free port)
  * Scotch - similar to Jekyll but without build
   * Redis caching
   * uses Geddy
@@ -12,7 +13,10 @@ Alternatives:
  * Basic blog - https://github.com/hij1nx/blog
   * Works fine (after changing to a free port)
 
-Scotch and Blacksmith generates static HTML
+Some notes:
+ * Scotch and Blacksmith generates static HTML which is good
+ * Wheat and Basic blog requires a server running which is bad
+ * Scotch is not stable according to the author and requires a Redis instance for caching which is bad
 
 Geddy and Calipso are ranked high by Nodecloud (based on web site traffic).
 
