@@ -47,7 +47,7 @@ http://.../wordpress
 ```
 
 
-# Multilingua
+# Multilingual
 
 * http://wordpress.org/extend/plugins/qtranslate/
 
