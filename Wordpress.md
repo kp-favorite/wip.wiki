@@ -2,7 +2,9 @@ Lite om wordpress.
 
 # Pretty links
 
+Bra artikel: https://help.ubuntu.com/community/EnablingUseOfApacheHtaccessFiles
 
+1. Kolla a mod_rewrite är på `sudo apache2ctl -M`. Slå på med `sudo a2enmod rewrite`
 1. Ändra så att Wordpress har skrivrättigheter i det bibliotek det installalerats (satte g+w tror jag)
 1. Gå in i Wordpress: Settings > Permalinks > Custom - /%post_id%/%postname%/
 1. Lägg till följande
