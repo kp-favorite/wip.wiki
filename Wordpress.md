@@ -1,33 +1,33 @@
-[[Main_Page]]
+Lite om wordpress.
+
+# Pretty links
 
 
-== Pretty links ==
+1. Ändra så att Wordpress har skrivrättigheter i det bibliotek det installalerats (satte g+w tror jag)
+1. Gå in i Wordpress: Settings > Permalinks > Custom - /%post_id%/%postname%/
+1. Lägg till följande
 
-
-# Ändra så att Wordpress har skrivrättigheter i det bibliotek det installalerats (satte g+w tror jag)
-# Gå in i Wordpress: Settings > Permalinks > Custom - /%post_id%/%postname%/
-# Lägg till följande
-<pre>
+```
 vi /etc/httpd/conf/httpd.conf
 <Directory "var/www/html/dev-gizur-com">
     AllowOverride All
 </Directory>
-</pre>
+```
 
-== Ta bort leave a reply ==
+# Ta bort leave a reply
 
-St'ng av under Settings > Discussion för nya sidor.
+Stäng av under Settings > Discussion för nya sidor.
 
 * http://wordpress.org/support/topic/how-to-disable-leave-a-reply-section-to-a-blog-post
 
-<pre>
+```
 UPDATE wp_posts SET comment_status='closed' WHERE post_status = 'publish' AND post_type = 'page';
-</pre>
+```
 
 
-== Installation ==
+# Installation
 
-<pre>
+```
 wget http://wordpress.org/latest.zip
 unzip
 
@@ -44,17 +44,16 @@ http://s2.gizur.com/phpMyAdmin/
 Create database user and schema
 
 http://.../wordpress
-</pre>
+```
 
 
-== Multi.lingual ==
+# Multilingua
 
 * http://wordpress.org/extend/plugins/qtranslate/
 
-<pre>
+```
 wget http://downloads.wordpress.org/plugin/qtranslate.2.5.20.zip
 unzip qtranslate.2.5.20.zip
 chown -R apache.apache qtranslate
 mv qtranslate /var/www/html/gizurguide/wp-content/plugins/
-
-</pre>
+```
