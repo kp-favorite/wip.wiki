@@ -20,6 +20,7 @@ Some notes:
  * Scotch and Blacksmith generates static HTML which is good
  * Wheat and Basic blog requires a server running which is bad
  * Scotch is not stable according to the author and requires a Redis instance for caching which is bad
+ * Calipso is more of a traditional CMS which is bad in this case
 
 Geddy and Calipso are ranked high by Nodecloud (based on web site traffic).
 
