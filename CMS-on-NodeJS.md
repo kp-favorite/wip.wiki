@@ -9,6 +9,8 @@ Alternatives:
  * Blacksmith - by Nodejitsu - http://blog.nodejitsu.com/introducing-blacksmith
   * Was unable to make this work. Rendering the unit tests gave empty results (I created an issue)
  * Calipso - seams to have high ambitions, not sure how mature it is yet
+  * traditional CMS, uses MongoDB
+  * Been around some time so uses old approach, not building static pages based on markdown etc.
  * GeddyJS - http://geddyjs.org/faq
   * More framework than a CMS
  * Basic blog - https://github.com/hij1nx/blog
