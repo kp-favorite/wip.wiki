@@ -1,6 +1,7 @@
 Articles:
 
 * http://www.designhammer.com/blog/testing-ios-applications-right-way
+* http://www.carehart.org/blog/client/index.cfm/2006/11/28/alternative_http_debugging_proxies
 
 Tools:
 * http://slowyapp.com/
