@@ -1,5 +1,7 @@
 _Work In Progress_ is a Blog written by Jonas Colmsjö. It is actually my public playground with misc. notes and things I'm working on. Feel free to poke around...
 
+2012-11-21: [[Testing Mobile apps]]
+
 2012-11-19: [[CMS on NodeJS]]
 
 2012-11-18: [[More on web frontend development]]
