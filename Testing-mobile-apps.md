@@ -2,6 +2,7 @@ Articles:
 
 * http://www.designhammer.com/blog/testing-ios-applications-right-way
 * http://www.carehart.org/blog/client/index.cfm/2006/11/28/alternative_http_debugging_proxies
+* connect mobile to mac - http://www.tuaw.com/2009/09/25/mac-101-create-a-wireless-network-between-mac-and-iphone/
 
 Tools:
 * http://slowyapp.com/
