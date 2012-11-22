@@ -10,7 +10,8 @@ Some frameworks:
 
 Articles:
  * http://quirksmode.org/
-
+ * http://meyerweb.com/eric/tools/css/reset/index.html
+  * http://meyerweb.com/eric/thoughts/2007/04/18/reset-reasoning/
 
 # Responsive design
 
@@ -56,4 +57,3 @@ Articles:
  * http://jsbeautifier.org/
 
  
-
