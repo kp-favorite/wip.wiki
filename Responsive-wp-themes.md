@@ -9,8 +9,14 @@ Search:
 
 
 Themes:
- * http://320press.com/wpbs/
- * http://themeforest.net/item/decision-bootstrap-responsive-template/3207933
- * https://github.com/malarkey/320andup/ - GENERIC, NOT WP
- * http://wordpress.org/extend/themes/hybrid
+* http://320press.com/wpbs/
+* http://themeforest.net/item/decision-bootstrap-responsive-template/3207933
+* https://github.com/malarkey/320andup/ - GENERIC, NOT WP
+* http://wordpress.org/extend/themes/hybrid
 * http://wpbasis.de/readme-en_US.php
+
+Other Bootstrap tools:
+* CDN - http://www.bootstrapcdn.com/
+* Colors - http://bootswatch.com/
+
+
