@@ -20,11 +20,11 @@ Other Bootstrap tools:
 * Colors
  * http://bootswatch.com/
  * http://bootswatchr.com/
+ * http://stylebootstrap.info/
 * Interface builder - http://jetstrap.com/
 * Code snippets - http://bootsnipp.com/
 * http://builtwithbootstrap.com/
 * http://www.bootstraphero.com/
-* http://stylebootstrap.info/
 
 
 
