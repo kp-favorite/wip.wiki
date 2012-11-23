@@ -12,3 +12,4 @@ Themes:
  * http://320press.com/wpbs/
  * http://themeforest.net/item/decision-bootstrap-responsive-template/3207933
  * https://github.com/malarkey/320andup/ - GENERIC, NOT WP
+ * http://wordpress.org/extend/themes/hybrid
