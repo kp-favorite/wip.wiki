@@ -17,6 +17,14 @@ Themes:
 
 Other Bootstrap tools:
 * CDN - http://www.bootstrapcdn.com/
-* Colors - http://bootswatch.com/
+* Colors
+ * http://bootswatch.com/
+ * http://bootswatchr.com/
 * Interface builder - http://jetstrap.com/
 * Code snippets - http://bootsnipp.com/
+* http://builtwithbootstrap.com/
+* http://www.bootstraphero.com/
+* http://stylebootstrap.info/
+
+
+
