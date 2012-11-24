@@ -5,6 +5,9 @@ Articles:
  * http://wpmu.org/7-free-twitter-bootstrap-themes-for-wordpress/
  * http://stackoverflow.com/questions/tagged/bootstrap
 
+Tutorial:
+ * http://wp.tutsplus.com/tutorials/theme-development/developing-wordpress-themes-using-responsive-frameworks/
+
 Search:
  * http://themeforest.net/search?utf8=%E2%9C%93&term=bootstrap
 
@@ -27,4 +30,3 @@ Other Bootstrap tools:
 * Code snippets - http://bootsnipp.com/
 * http://builtwithbootstrap.com/
 * http://www.bootstraphero.com/
-
