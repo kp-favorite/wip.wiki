@@ -21,6 +21,8 @@ Themes:
 * http://responsivetwentyten.com/
 * http://themeforest.net/item/good-minimal-a-responsive-wordpress-theme/410879?ref=WordPressPremium
 * http://themeforest.net/item/modulo-responsive-premium-theme/795863?ref=WordPressPremium
+* http://www.rootstheme.com/
+
 
 Generic:
 * https://github.com/malarkey/320andup/
