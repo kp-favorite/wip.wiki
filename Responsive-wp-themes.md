@@ -4,6 +4,8 @@ Articles:
  * http://wpmu.org/top-10-free-responsive-wordpress-themes/
  * http://wpmu.org/7-free-twitter-bootstrap-themes-for-wordpress/
  * http://stackoverflow.com/questions/tagged/bootstrap
+ * Performance - http://developer.yahoo.com/performance/rules.html#gzip
+
 
 Tutorial:
  * http://wp.tutsplus.com/tutorials/theme-development/developing-wordpress-themes-using-responsive-frameworks/
