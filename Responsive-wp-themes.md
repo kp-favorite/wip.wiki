@@ -33,6 +33,7 @@ Generic:
 * http://www.yaml.de/
 * https://github.com/h5bp/html5-boilerplate
 * https://github.com/eddiemachado/bones
+* https://github.com/eddiemachado/bones-genesis
 
 Other Bootstrap tools:
 * CDN - http://www.bootstrapcdn.com/
