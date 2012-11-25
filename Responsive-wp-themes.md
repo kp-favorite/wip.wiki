@@ -32,6 +32,7 @@ Generic:
 * http://foundation.zurb.com/
 * http://www.yaml.de/
 * https://github.com/h5bp/html5-boilerplate
+* https://github.com/eddiemachado/bones
 
 Other Bootstrap tools:
 * CDN - http://www.bootstrapcdn.com/
