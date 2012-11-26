@@ -78,7 +78,7 @@ mysql -uUSER -pPASSWORD -hus-cdbr-east-02.cleardb.com -DDATABASE
 
 Export database:
 ```
-mysqldump -u USER -p PASSWORD -h us-cdbr-east-02.cleardb.com DATABASE 
+mysqldump -uUSER -pPASSWORD -hus-cdbr-east-02.cleardb.com DATABASE 
 ```
 
 Import database dump:
