@@ -83,5 +83,5 @@ mysqldump -uUSER -pPASSWORD -hus-cdbr-east-02.cleardb.com DATABASE
 
 Import database dump:
 ```
-mysql -u USER -p PASSWORD -h us-cdbr-east-02.cleardb.com DATABASE < data.sql
+mysql -uUSER -pPASSWORD -hus-cdbr-east-02.cleardb.com DATABASE < data.sql
 ```
