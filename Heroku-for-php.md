@@ -53,3 +53,10 @@ else {
  die("Your heroku DATABASE_URL does not appear to be correctly specified.");
 }
 ```
+
+
+Update wp-config.php with random strings from here: https://api.wordpress.org/secret-key/1.1/salt/
+
+
+
+
