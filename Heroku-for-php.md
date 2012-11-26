@@ -54,9 +54,11 @@ else {
 }
 ```
 
+Update wp-config.php with:
+ * random strings from here: https://api.wordpress.org/secret-key/1.1/salt/
+ * site URL - define('WP_SITEURL', 'http://' . $_SERVER['SERVER_NAME'] );
 
-Update wp-config.php with random strings from here: https://api.wordpress.org/secret-key/1.1/salt/
 
-
+Then commit and push to heroku!
 
 
