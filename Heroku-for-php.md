@@ -31,6 +31,9 @@ Thank you. Please log in to StillAlive via Heroku to setup your monitoring.
 Use `heroku addons:docs stillalive:basic` to view documentation.
 
 heroku addons:add cleardb:ignite     # Adds the MySQL option to the Heroku app's config
+Adding cleardb:ignite on mysterious-ravine-7314... done, v4 (free)
+Use `heroku addons:docs cleardb:ignite` to view documentation.
+
 heroku config                        # See the URLs for your new databases
 heroku config:add DATABASE_URL=mysql://... # Replace the "mysql://..." with the URL from CLEARDB_DATABASE_URL
 ```
