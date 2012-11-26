@@ -76,8 +76,12 @@ CLEARDB_DATABASE_URL: mysql://USER:PASWORD@us-cdbr-east-02.cleardb.com/DATABASE?
 mysql -uUSER -pPASSWORD -hus-cdbr-east-02.cleardb.com -DDATABASE
 ```
 
+Export database:
+```
+mysqldump -u USER -p PASSWORD -h us-cdbr-east-02.cleardb.com DATABASE 
+```
+
 Import database dump:
 ```
 mysql -u USER -p PASSWORD -h us-cdbr-east-02.cleardb.com DATABASE < data.sql
 ```
-
