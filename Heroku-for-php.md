@@ -63,3 +63,16 @@ Update wp-config.php with:
 Then commit and push to heroku!
 
 
+## Manage MySQL on cleardb
+
+Heroku/CLeardb don't support phpMyAdmin. Command line tools can be used instead.
+
+```
+# Show configuration
+heroku config
+CLEARDB_DATABASE_URL: mysql://USER:PASWORD@us-cdbr-east-02.cleardb.com/DATABASE?reconnect=true
+
+# Connect with mysql etc.
+mysql -uUSER -pPASSWORD -hus-cdbr-east-02.cleardb.com -DDATABASE
+```
+
