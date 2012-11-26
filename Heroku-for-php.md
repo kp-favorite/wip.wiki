@@ -1,7 +1,7 @@
 
-
 * http://phpfog.com
 * http://heroku.com <-- "hidden" support for PHP! see John Barton
+ * http://www.quora.com/John-Barton-2
 * http://pagodabox.com
 * http://cloudcontrol.com
 * http://kodingen.com
