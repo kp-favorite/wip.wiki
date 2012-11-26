@@ -25,6 +25,8 @@ Articles:
 
 ```
 heroku create --stack cedar --remote production
+heroku rename REPO-NAME # Or call it whatever you like for your project
+
 heroku addons:add stillalive:basic
 Adding stillalive:basic on mysterious-ravine-7314... done, v3 (free)
 Thank you. Please log in to StillAlive via Heroku to setup your monitoring.
