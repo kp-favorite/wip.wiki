@@ -24,6 +24,23 @@ Articles:
 
 
 ```
-
+heroku create --stack cedar --remote production
+heroku addons:add stillalive:basic
+heroku addons:add cleardb:ignite     # Adds the MySQL option to the Heroku app's config
+heroku config                        # See the URLs for your new databases
+heroku config:add DATABASE_URL=mysql://... # Replace the "mysql://..." with the URL from CLEARDB_DATABASE_URL
 ```
 
+Update wp-config.php:
+```
+if (isset($_SERVER["DATABASE_URL"])) {
+ $db = parse_url($_SERVER["DATABASE_URL"]);
+ define("DB_NAME", trim($db["path"],"/"));
+ define("DB_USER", $db["user"]);
+ define("DB_PASSWORD", $db["pass"]);
+ define("DB_HOST", $db["host"]);
+}
+else {
+ die("Your heroku DATABASE_URL does not appear to be correctly specified.");
+}
+```
