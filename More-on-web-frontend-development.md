@@ -19,6 +19,8 @@ Articles:
 * http://phonegap.com/
 * http://incubator.apache.org/cordova/
  * Let's JavaScript app access camera, accelerometer etc.
+* Firefox OS - http://www.mozilla.org/en-US/firefoxos/
+
 
 # Responsive design
 
