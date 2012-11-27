@@ -13,6 +13,13 @@ Articles:
  * http://meyerweb.com/eric/tools/css/reset/index.html
   * http://meyerweb.com/eric/thoughts/2007/04/18/reset-reasoning/
 
+
+# Mobile frameworks
+
+* http://phonegap.com/
+* http://incubator.apache.org/cordova/
+
+
 # Responsive design
 
 Web sites that works both on mobile and dekstop browsers.
