@@ -21,6 +21,7 @@ Articles:
  * Let's JavaScript app access camera, accelerometer etc.
 * Firefox OS - http://www.mozilla.org/en-US/firefoxos/
  * An alternative to phonegap?
+ * Introduction - https://hacks.mozilla.org/2012/11/hacking-firefox-os/
 
 # Responsive design
 
