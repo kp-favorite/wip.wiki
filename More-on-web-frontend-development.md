@@ -20,7 +20,7 @@ Articles:
 * http://incubator.apache.org/cordova/
  * Let's JavaScript app access camera, accelerometer etc.
 * Firefox OS - http://www.mozilla.org/en-US/firefoxos/
-
+ * An alternative to phonegap?
 
 # Responsive design
 
