@@ -18,7 +18,7 @@ Articles:
 
 * http://phonegap.com/
 * http://incubator.apache.org/cordova/
-
+ * Let's JavaScript app access camera, accelerometer etc.
 
 # Responsive design
 
