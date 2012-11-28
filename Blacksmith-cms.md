@@ -11,4 +11,10 @@ ls test/fixtures/docsite/public
 ls test/fixtures/docsite/public
 ```
 
+Then render the blog also:
+
+```
+./bin/blacksmith test/fixtures/blog
+ls test/fixtures/blog/public
+```
 
