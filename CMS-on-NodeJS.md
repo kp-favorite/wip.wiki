@@ -8,6 +8,7 @@ Alternatives:
   * not stable according to author - https://github.com/techwraith/scotch
  * Blacksmith - by Nodejitsu - http://blog.nodejitsu.com/introducing-blacksmith
   * Was unable to make this work. Rendering the unit tests gave empty results (I created an issue)
+  * UPDATE: My issue was answered. It worked fine after updating nodejs and cloning blacksmith once more.
  * Calipso - seams to have high ambitions, not sure how mature it is yet
   * traditional CMS, uses MongoDB
   * Been around some time so uses old approach, not building static pages based on markdown etc.
