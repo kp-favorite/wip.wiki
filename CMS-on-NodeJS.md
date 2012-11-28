@@ -25,6 +25,8 @@ Some notes:
 
 Geddy and Calipso are ranked high by Nodecloud (based on web site traffic).
 
+CONCLUSION: I'm going forward with blacksmith. Mainly because static html files are generated and no application server or database is needed.
+
 Articles:
  * http://siliconangle.com/blog/2012/02/03/5-content-management-or-blog-publishing-systems-written-in-node-js/
  * Listing of Node resoruces, CMS and others - http://www.nodecloud.org/
