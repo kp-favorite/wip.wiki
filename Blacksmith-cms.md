@@ -19,3 +19,10 @@ ls test/fixtures/blog/public
 ```
 
 ISSUE: The links in index.html are all broken. I've created an issue for this.
+
+Frameworks used by blacksmith:
+
+* http://flatironjs.org/
+* https://github.com/flatiron/plates
+* https://github.com/chjj/marked
+
