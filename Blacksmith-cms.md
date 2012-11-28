@@ -18,3 +18,4 @@ Then render the blog also:
 ls test/fixtures/blog/public
 ```
 
+ISSUE: The links in index.html are all broken. I've created an issue for this.
