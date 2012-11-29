@@ -1,5 +1,12 @@
 _Work In Progress_ is a Blog written by Jonas Colmsjö. It is actually my public playground with misc. notes and things I'm working on. Feel free to poke around...
 
+This site has been moved to http://wip.herokuapp.com/
+
+Redirection of colmsjo.com should have been updated by now...
+
+
+-----
+
 2012-11-28: [[Blacksmith CMS]] - generate HTML files from markdown
 
 2012-11-26: [[Heroku for PHP]]
