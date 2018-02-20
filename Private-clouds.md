@@ -14,3 +14,4 @@ Links:
 * http://www.linux-kvm.com/content/migrating-your-virtual-machine-ec2-kvm
 * http://www.computerworld.com/s/article/9178440/Red_Hat_launches_hybrid_cloud_platform
 * http://knol.google.com/k/private-cloud-setup-using-eucalyptus-and-xen#
+* https://www.stackscale.com/solutions/private-cloud/
